@@ -1,0 +1,1001 @@
+﻿Transaction ID,Day,Month,Year,Day Name,Brand,Units Sold,Price Per Unit,Customer Name,Customer Age,City,Payment Method,Customer Ratings,Mobile Model,Date,Sales Amount
+1,6,3,2024,Wednesday,Xiaomi,2,39577.0,Manoj Siddiqui,56,Coimbatore,UPI,5,Xiaomi 12,2024-03-06,79154.0
+2,19,7,2025,Saturday,OnePlus,1,72754.0,Aditya Joshi,35,Kolkata,Credit Card,1,OnePlus 11,2025-07-19,72754.0
+3,23,4,2025,Wednesday,OnePlus,6,39142.0,Manoj Siddiqui,59,Jodhpur,Credit Card,4,OnePlus 10,2025-04-23,234852.0
+4,16,11,2024,Saturday,Vivo,7,23028.0,Riya Das,42,Vadodara,Credit Card,3,Vivo V23,2024-11-16,161196.0
+5,12,11,2024,Tuesday,Vivo,7,35800.0,Pooja Mishra,34,Bengaluru,UPI,4,Vivo V23,2024-11-12,250600.0
+6,19,9,2025,Friday,Xiaomi,9,31771.0,Rohit Kumar,18,Pune,Credit Card,1,Mi 11,2025-09-19,285939.0
+7,3,3,2024,Sunday,Samsung,5,65770.0,Anjali Gupta,44,Vadodara,Credit Card,3,Galaxy A51,2024-03-03,328850.0
+8,24,5,2025,Saturday,Xiaomi,8,29606.0,Arjun Roy,45,Gorakhpur,UPI,4,Mi 11,2025-05-24,236848.0
+9,27,5,2024,Monday,Vivo,7,16111.0,Sneha Sharma,59,Jodhpur,Cash,2,Vivo V23,2024-05-27,112777.0
+10,9,3,2024,Saturday,Apple,3,104617.0,Sneha Sharma,48,Chennai,UPI,5,iPhone 14,2024-03-09,313851.0
+11,19,1,2025,Sunday,Apple,8,55492.0,Neha Mehta,19,Chennai,Credit Card,3,iPhone 13,2025-01-19,443936.0
+12,14,12,2025,Sunday,Xiaomi,1,17333.0,Nisha Rao,42,Gorakhpur,Credit Card,2,Mi 11,2025-12-14,17333.0
+13,21,6,2025,Saturday,Apple,6,95146.0,Simran Kaur,49,Mumbai,Debit Card,1,iPhone 13,2025-06-21,570876.0
+14,10,7,2025,Thursday,Samsung,9,66551.0,Riya Das,39,Hyderabad,UPI,1,Galaxy A51,2025-07-10,598959.0
+15,8,6,2025,Sunday,Samsung,6,77313.0,Karan Rawat,36,Lucknow,UPI,3,Galaxy A51,2025-06-08,463878.0
+16,28,7,2025,Monday,Apple,9,66807.0,Rahul Verma,52,Delhi,UPI,3,iPhone 14,2025-07-28,601263.0
+17,10,1,2025,Friday,Samsung,1,20082.0,Amit Yadav,44,Vadodara,Credit Card,5,Galaxy S22,2025-01-10,20082.0
+18,3,4,2024,Wednesday,Xiaomi,5,52935.0,Sneha Sharma,47,Delhi,UPI,4,Redmi Note 10,2024-04-03,264675.0
+19,5,9,2025,Friday,Apple,8,57354.0,Nisha Rao,37,Gorakhpur,Cash,1,iPhone 15,2025-09-05,458832.0
+20,25,11,2024,Monday,Xiaomi,6,17290.0,Nisha Rao,29,Coimbatore,UPI,3,Mi 11,2024-11-25,103740.0
+21,31,12,2024,Tuesday,Xiaomi,8,21692.0,Anjali Gupta,40,Jodhpur,UPI,3,Mi 11,2024-12-31,173536.0
+22,28,9,2024,Saturday,Samsung,5,50646.0,Anjali Gupta,59,Jodhpur,Credit Card,1,Galaxy S21,2024-09-28,253230.0
+23,13,5,2024,Monday,Apple,7,115626.0,Amit Yadav,43,Bengaluru,Cash,4,iPhone 12,2024-05-13,809382.0
+24,8,11,2025,Saturday,Vivo,4,34098.0,Kavita Jain,48,Gorakhpur,Debit Card,3,Vivo V23,2025-11-08,136392.0
+25,25,7,2025,Friday,Apple,8,101653.0,Pooja Mishra,23,Gorakhpur,Cash,1,iPhone 12,2025-07-25,813224.0
+26,15,4,2025,Tuesday,Samsung,2,24788.0,Nisha Rao,60,Bengaluru,Credit Card,3,Galaxy Note 20,2025-04-15,49576.0
+27,21,10,2024,Monday,OnePlus,3,38388.0,Vikas Patel,28,Chennai,Cash,4,OnePlus 11,2024-10-21,115164.0
+28,24,8,2025,Sunday,OnePlus,1,45269.0,Simran Kaur,59,Mumbai,Cash,2,OnePlus 11,2025-08-24,45269.0
+29,2,2,2025,Sunday,Xiaomi,7,14929.0,Karan Rawat,37,Hyderabad,UPI,2,Xiaomi 12,2025-02-02,104503.0
+30,20,11,2024,Wednesday,Samsung,3,31960.0,Anjali Gupta,57,Chennai,Credit Card,1,Galaxy S21,2024-11-20,95880.0
+31,25,11,2024,Monday,Xiaomi,3,22491.0,Kavita Jain,56,Jodhpur,Cash,2,Redmi Note 10,2024-11-25,67473.0
+32,15,6,2024,Saturday,Xiaomi,8,13982.0,Arjun Roy,50,Chennai,UPI,5,Mi 11,2024-06-15,111856.0
+33,8,3,2024,Friday,Samsung,4,52168.0,Nisha Rao,57,Coimbatore,Cash,4,Galaxy S22,2024-03-08,208672.0
+34,9,2,2025,Sunday,Vivo,2,32266.0,Sanjay Thakur,44,Jodhpur,Credit Card,1,Vivo T1,2025-02-09,64532.0
+35,11,10,2025,Saturday,Apple,1,50594.0,Rohit Kumar,54,Lucknow,Credit Card,3,iPhone 12,2025-10-11,50594.0
+36,16,2,2024,Friday,Apple,3,83490.0,Sneha Sharma,25,Hyderabad,UPI,1,iPhone 13,2024-02-16,250470.0
+37,19,9,2025,Friday,Vivo,9,34813.0,Riya Das,21,Bengaluru,Cash,3,Vivo Y51,2025-09-19,313317.0
+38,27,8,2025,Wednesday,Apple,5,104839.0,Amit Yadav,41,Delhi,Debit Card,1,iPhone 14,2025-08-27,524195.0
+39,21,7,2024,Sunday,Apple,9,110206.0,Vikas Patel,52,Jodhpur,UPI,4,iPhone 12,2024-07-21,991854.0
+40,6,4,2025,Sunday,Xiaomi,2,29067.0,Rohit Kumar,50,Kolkata,UPI,3,Redmi Note 10,2025-04-06,58134.0
+41,30,4,2024,Tuesday,OnePlus,4,64772.0,Neha Mehta,40,Pune,UPI,4,OnePlus Nord,2024-04-30,259088.0
+42,8,7,2025,Tuesday,Vivo,2,16945.0,Neha Mehta,40,Gorakhpur,UPI,3,Vivo S1,2025-07-08,33890.0
+43,27,5,2025,Tuesday,Xiaomi,4,24958.0,Neha Mehta,44,Bengaluru,Debit Card,2,Mi 11,2025-05-27,99832.0
+44,16,9,2024,Monday,OnePlus,6,28052.0,Arjun Roy,55,Gorakhpur,Credit Card,2,OnePlus 9,2024-09-16,168312.0
+45,19,2,2024,Monday,Apple,8,82399.0,Riya Das,54,Vadodara,UPI,2,iPhone 12,2024-02-19,659192.0
+46,10,12,2025,Wednesday,Samsung,4,40620.0,Pooja Mishra,22,Jodhpur,UPI,3,Galaxy S21,2025-12-10,162480.0
+47,21,11,2024,Thursday,Samsung,7,29587.0,Rahul Verma,43,Hyderabad,Debit Card,3,Galaxy S22,2024-11-21,207109.0
+48,14,10,2025,Tuesday,Apple,6,105143.0,Riya Das,34,Pune,UPI,4,iPhone 15,2025-10-14,630858.0
+49,10,5,2025,Saturday,Xiaomi,3,22751.0,Priya Singh,52,Kolkata,Cash,1,Redmi Note 10,2025-05-10,68253.0
+50,22,7,2025,Tuesday,Samsung,9,31914.0,Amit Yadav,39,Lucknow,UPI,2,Galaxy A51,2025-07-22,287226.0
+51,9,7,2025,Wednesday,Vivo,4,13319.0,Vikas Patel,60,Jodhpur,UPI,5,Vivo S1,2025-07-09,53276.0
+52,22,5,2024,Wednesday,Apple,2,80106.0,Rahul Verma,36,Bengaluru,Cash,5,iPhone 12,2024-05-22,160212.0
+53,23,9,2024,Monday,Apple,9,69237.0,Neha Mehta,47,Hyderabad,UPI,5,iPhone 14,2024-09-23,623133.0
+54,7,12,2024,Saturday,OnePlus,9,39048.0,Anjali Gupta,22,Coimbatore,Cash,2,OnePlus 11,2024-12-07,351432.0
+55,29,12,2024,Sunday,Apple,1,63880.0,Aditya Joshi,58,Kolkata,UPI,1,iPhone 15,2024-12-29,63880.0
+56,2,2,2024,Friday,Samsung,9,67711.0,Kavita Jain,24,Coimbatore,Cash,1,Galaxy S22,2024-02-02,609399.0
+57,3,2,2025,Monday,Samsung,9,79891.0,Aarav Sharma,34,Coimbatore,Cash,1,Galaxy A51,2025-02-03,719019.0
+58,22,4,2024,Monday,Vivo,8,25432.0,Manoj Siddiqui,54,Hyderabad,Cash,5,Vivo S1,2024-04-22,203456.0
+59,27,6,2025,Friday,Vivo,3,30219.0,Manoj Siddiqui,59,Coimbatore,UPI,5,Vivo V23,2025-06-27,90657.0
+60,14,5,2025,Wednesday,Vivo,6,37617.0,Neha Mehta,38,Pune,Cash,5,Vivo Y51,2025-05-14,225702.0
+61,5,11,2025,Wednesday,Apple,5,124907.0,Pooja Mishra,38,Vadodara,Debit Card,4,iPhone 14,2025-11-05,624535.0
+62,28,6,2025,Saturday,Samsung,6,56787.0,Nisha Rao,20,Chennai,UPI,2,Galaxy S21,2025-06-28,340722.0
+63,25,9,2024,Wednesday,Xiaomi,6,49820.0,Neha Mehta,60,Gorakhpur,UPI,3,Mi 11,2024-09-25,298920.0
+64,8,12,2025,Monday,Vivo,6,38984.0,Sneha Sharma,18,Vadodara,Debit Card,5,Vivo T1,2025-12-08,233904.0
+65,27,10,2024,Sunday,Vivo,5,35118.0,Neha Mehta,19,Lucknow,UPI,5,Vivo V23,2024-10-27,175590.0
+66,26,8,2024,Monday,Xiaomi,7,29664.0,Anjali Gupta,38,Coimbatore,Cash,3,Mi 11,2024-08-26,207648.0
+67,23,10,2025,Thursday,Xiaomi,5,11814.0,Neha Mehta,18,Gorakhpur,Cash,5,Xiaomi 12,2025-10-23,59070.0
+68,27,9,2024,Friday,Apple,1,46264.0,Rohit Kumar,25,Chennai,UPI,2,iPhone 14,2024-09-27,46264.0
+69,25,2,2024,Sunday,Samsung,1,46836.0,Rahul Verma,44,Lucknow,Credit Card,3,Galaxy S22,2024-02-25,46836.0
+70,9,12,2024,Monday,Vivo,9,25312.0,Meera Nair,48,Delhi,Credit Card,5,Vivo S1,2024-12-09,227808.0
+71,4,8,2025,Monday,Samsung,9,41737.0,Rahul Verma,30,Mumbai,UPI,2,Galaxy S21,2025-08-04,375633.0
+72,18,5,2024,Saturday,Xiaomi,6,34704.0,Arjun Roy,52,Vadodara,Debit Card,4,Mi 11,2024-05-18,208224.0
+73,4,12,2024,Wednesday,Vivo,2,27221.0,Arjun Roy,44,Coimbatore,UPI,3,Vivo T1,2024-12-04,54442.0
+74,4,4,2024,Thursday,Xiaomi,8,47321.0,Manoj Siddiqui,27,Jodhpur,UPI,2,Redmi Note 11,2024-04-04,378568.0
+75,16,5,2025,Friday,Xiaomi,2,13106.0,Sanjay Thakur,48,Lucknow,Debit Card,2,Xiaomi 12,2025-05-16,26212.0
+76,13,12,2024,Friday,Vivo,4,16431.0,Aarav Sharma,43,Pune,UPI,4,Vivo V23,2024-12-13,65724.0
+77,29,8,2024,Thursday,OnePlus,3,63202.0,Amit Yadav,52,Chennai,Debit Card,3,OnePlus 9,2024-08-29,189606.0
+78,14,6,2024,Friday,Vivo,1,36979.0,Priya Singh,24,Vadodara,UPI,2,Vivo Y51,2024-06-14,36979.0
+79,16,2,2025,Sunday,Xiaomi,8,54757.0,Riya Das,27,Mumbai,Credit Card,4,Xiaomi 12,2025-02-16,438056.0
+80,4,5,2025,Sunday,Samsung,5,75723.0,Manoj Siddiqui,31,Lucknow,UPI,1,Galaxy S22,2025-05-04,378615.0
+81,18,11,2025,Tuesday,Vivo,3,38367.0,Kavita Jain,32,Pune,Cash,1,Vivo Y51,2025-11-18,115101.0
+82,15,11,2024,Friday,Vivo,5,19373.0,Neha Mehta,56,Hyderabad,Cash,5,Vivo Y51,2024-11-15,96865.0
+83,27,4,2024,Saturday,Apple,1,77133.0,Rohit Kumar,49,Chennai,Debit Card,4,iPhone 12,2024-04-27,77133.0
+84,31,8,2025,Sunday,Samsung,4,31570.0,Sanjay Thakur,41,Lucknow,Debit Card,3,Galaxy S22,2025-08-31,126280.0
+85,5,4,2025,Saturday,OnePlus,5,52559.0,Simran Kaur,41,Kolkata,Cash,1,OnePlus 11,2025-04-05,262795.0
+86,26,5,2025,Monday,Vivo,4,39981.0,Nisha Rao,56,Delhi,Cash,3,Vivo V23,2025-05-26,159924.0
+87,12,3,2024,Tuesday,Apple,8,72571.0,Vikas Patel,37,Kolkata,Credit Card,3,iPhone 13,2024-03-12,580568.0
+88,16,8,2024,Friday,Samsung,3,52661.0,Vikas Patel,27,Bengaluru,Debit Card,3,Galaxy Note 20,2024-08-16,157983.0
+89,15,7,2025,Tuesday,Apple,2,68704.0,Neha Mehta,23,Lucknow,Credit Card,1,iPhone 14,2025-07-15,137408.0
+90,31,8,2025,Sunday,Apple,5,58584.0,Arjun Roy,32,Hyderabad,Debit Card,3,iPhone 12,2025-08-31,292920.0
+91,14,11,2024,Thursday,OnePlus,8,29125.0,Rohit Kumar,46,Chennai,UPI,3,OnePlus 9,2024-11-14,233000.0
+92,11,8,2025,Monday,Samsung,4,16230.0,Meera Nair,38,Jodhpur,Credit Card,2,Galaxy S22,2025-08-11,64920.0
+93,7,9,2025,Sunday,Samsung,1,81299.0,Priya Singh,36,Coimbatore,Cash,1,Galaxy S22,2025-09-07,81299.0
+94,10,10,2024,Thursday,Vivo,9,22295.0,Pooja Mishra,38,Gorakhpur,UPI,5,Vivo T1,2024-10-10,200655.0
+95,18,10,2025,Saturday,Apple,4,111730.0,Amit Yadav,59,Vadodara,UPI,4,iPhone 12,2025-10-18,446920.0
+96,29,7,2024,Monday,Samsung,2,61737.0,Manoj Siddiqui,60,Jodhpur,Debit Card,4,Galaxy A51,2024-07-29,123474.0
+97,24,6,2024,Monday,Xiaomi,6,17020.0,Simran Kaur,24,Vadodara,Credit Card,4,Redmi Note 11,2024-06-24,102120.0
+98,13,5,2025,Tuesday,Vivo,3,14790.0,Sanjay Thakur,22,Vadodara,UPI,4,Vivo V23,2025-05-13,44370.0
+99,10,4,2025,Thursday,OnePlus,9,64284.0,Nisha Rao,28,Mumbai,UPI,1,OnePlus 9,2025-04-10,578556.0
+100,12,4,2024,Friday,Vivo,3,17735.0,Rohit Kumar,54,Kolkata,Credit Card,3,Vivo T1,2024-04-12,53205.0
+101,31,8,2025,Sunday,Vivo,5,39139.0,Rohit Kumar,37,Hyderabad,Credit Card,5,Vivo T1,2025-08-31,195695.0
+102,26,5,2024,Sunday,Xiaomi,5,14582.0,Kavita Jain,55,Bengaluru,Debit Card,2,Xiaomi 12,2024-05-26,72910.0
+103,11,8,2025,Monday,OnePlus,3,56630.0,Pooja Mishra,45,Gorakhpur,Debit Card,5,OnePlus Nord,2025-08-11,169890.0
+104,6,1,2024,Saturday,Xiaomi,5,46281.0,Sneha Sharma,41,Kolkata,Cash,1,Xiaomi 12,2024-01-06,231405.0
+105,5,8,2025,Tuesday,OnePlus,1,31409.0,Aditya Joshi,30,Gorakhpur,Cash,2,OnePlus Nord,2025-08-05,31409.0
+106,29,7,2025,Tuesday,Xiaomi,6,20982.0,Manoj Siddiqui,32,Chennai,UPI,2,Xiaomi 12,2025-07-29,125892.0
+107,24,7,2025,Thursday,OnePlus,7,72978.0,Aarav Sharma,24,Hyderabad,Debit Card,4,OnePlus Nord,2025-07-24,510846.0
+108,1,5,2025,Thursday,Apple,9,66168.0,Nisha Rao,40,Hyderabad,UPI,1,iPhone 14,2025-05-01,595512.0
+109,10,12,2024,Tuesday,Xiaomi,3,28208.0,Manoj Siddiqui,30,Coimbatore,UPI,2,Redmi Note 10,2024-12-10,84624.0
+110,30,5,2025,Friday,Samsung,3,43574.0,Manoj Siddiqui,30,Lucknow,Debit Card,4,Galaxy Note 20,2025-05-30,130722.0
+111,21,7,2024,Sunday,Vivo,5,17350.0,Kavita Jain,19,Jodhpur,Debit Card,2,Vivo V23,2024-07-21,86750.0
+112,24,7,2025,Thursday,Vivo,7,34601.0,Pooja Mishra,52,Pune,UPI,5,Vivo T1,2025-07-24,242207.0
+113,10,2,2025,Monday,OnePlus,9,61996.0,Pooja Mishra,58,Gorakhpur,Cash,5,OnePlus 10,2025-02-10,557964.0
+114,1,12,2024,Sunday,OnePlus,1,39564.0,Manoj Siddiqui,39,Jodhpur,Credit Card,2,OnePlus 10,2024-12-01,39564.0
+115,4,1,2025,Saturday,Samsung,3,72965.0,Priya Singh,41,Jodhpur,UPI,3,Galaxy S22,2025-01-04,218895.0
+116,19,2,2025,Wednesday,Xiaomi,3,18014.0,Priya Singh,57,Bengaluru,UPI,2,Xiaomi 12,2025-02-19,54042.0
+117,28,1,2024,Sunday,Xiaomi,3,8202.0,Aditya Joshi,39,Delhi,UPI,2,Redmi Note 11,2024-01-28,24606.0
+118,12,4,2024,Friday,Samsung,5,53695.0,Rohit Kumar,44,Vadodara,Credit Card,4,Galaxy S22,2024-04-12,268475.0
+119,28,6,2024,Friday,Apple,8,124527.0,Karan Rawat,36,Hyderabad,Credit Card,2,iPhone 13,2024-06-28,996216.0
+120,24,3,2024,Sunday,Apple,1,48091.0,Anjali Gupta,40,Lucknow,Credit Card,1,iPhone 15,2024-03-24,48091.0
+121,17,11,2024,Sunday,Xiaomi,8,17776.0,Rohit Kumar,40,Hyderabad,UPI,2,Redmi Note 10,2024-11-17,142208.0
+122,3,5,2025,Saturday,Vivo,6,26124.0,Riya Das,48,Bengaluru,Debit Card,5,Vivo T1,2025-05-03,156744.0
+123,23,4,2025,Wednesday,OnePlus,6,64167.0,Aditya Joshi,43,Kolkata,Credit Card,2,OnePlus 10,2025-04-23,385002.0
+124,10,12,2024,Tuesday,Vivo,7,11938.0,Vikas Patel,39,Kolkata,Debit Card,2,Vivo T1,2024-12-10,83566.0
+125,17,9,2025,Wednesday,OnePlus,2,40528.0,Rahul Verma,21,Lucknow,UPI,4,OnePlus 9,2025-09-17,81056.0
+126,17,2,2025,Monday,Samsung,7,66537.0,Rohit Kumar,56,Delhi,Credit Card,1,Galaxy S21,2025-02-17,465759.0
+127,27,2,2024,Tuesday,Xiaomi,3,25462.0,Priya Singh,56,Hyderabad,Debit Card,2,Redmi Note 10,2024-02-27,76386.0
+128,13,7,2025,Sunday,Apple,5,60107.0,Kavita Jain,25,Coimbatore,UPI,1,iPhone 12,2025-07-13,300535.0
+129,24,2,2025,Monday,Vivo,7,15451.0,Amit Yadav,30,Gorakhpur,UPI,5,Vivo Y51,2025-02-24,108157.0
+130,8,4,2025,Tuesday,Xiaomi,6,27272.0,Neha Mehta,59,Delhi,UPI,5,Redmi Note 11,2025-04-08,163632.0
+131,17,2,2025,Monday,OnePlus,3,45327.0,Sneha Sharma,31,Delhi,UPI,4,OnePlus Nord,2025-02-17,135981.0
+132,8,2,2025,Saturday,Xiaomi,4,48506.0,Vikas Patel,52,Lucknow,Credit Card,2,Redmi Note 11,2025-02-08,194024.0
+133,7,3,2024,Thursday,Apple,5,96380.0,Sanjay Thakur,51,Coimbatore,UPI,4,iPhone 14,2024-03-07,481900.0
+134,12,2,2025,Wednesday,Samsung,1,62400.0,Vikas Patel,55,Jodhpur,UPI,4,Galaxy S22,2025-02-12,62400.0
+135,4,8,2025,Monday,Apple,7,123639.0,Simran Kaur,18,Kolkata,Credit Card,5,iPhone 12,2025-08-04,865473.0
+136,10,8,2024,Saturday,Apple,1,77947.0,Priya Singh,38,Kolkata,UPI,1,iPhone 12,2024-08-10,77947.0
+137,16,3,2025,Sunday,Xiaomi,5,26958.0,Rahul Verma,42,Lucknow,UPI,4,Redmi Note 11,2025-03-16,134790.0
+138,23,1,2024,Tuesday,Xiaomi,6,51398.0,Arjun Roy,53,Pune,Cash,1,Redmi Note 10,2024-01-23,308388.0
+139,11,9,2024,Wednesday,Xiaomi,1,19556.0,Sneha Sharma,27,Pune,UPI,3,Redmi Note 10,2024-09-11,19556.0
+140,15,11,2024,Friday,OnePlus,9,59600.0,Vikas Patel,31,Gorakhpur,UPI,5,OnePlus 11,2024-11-15,536400.0
+141,19,12,2025,Friday,Xiaomi,4,43465.0,Amit Yadav,25,Lucknow,UPI,1,Redmi Note 10,2025-12-19,173860.0
+142,5,6,2024,Wednesday,Xiaomi,1,12596.0,Aarav Sharma,50,Vadodara,UPI,1,Xiaomi 12,2024-06-05,12596.0
+143,21,7,2024,Sunday,Apple,6,82458.0,Karan Rawat,60,Vadodara,Credit Card,5,iPhone 13,2024-07-21,494748.0
+144,25,10,2024,Friday,Samsung,6,26641.0,Meera Nair,24,Coimbatore,UPI,1,Galaxy A51,2024-10-25,159846.0
+145,26,12,2025,Friday,Vivo,6,15117.0,Sneha Sharma,28,Coimbatore,UPI,4,Vivo Y51,2025-12-26,90702.0
+146,15,9,2025,Monday,Xiaomi,7,29800.0,Aditya Joshi,31,Hyderabad,Debit Card,3,Mi 11,2025-09-15,208600.0
+147,26,1,2024,Friday,Apple,5,68154.0,Karan Rawat,56,Bengaluru,Debit Card,2,iPhone 12,2024-01-26,340770.0
+148,20,6,2024,Thursday,Vivo,8,35270.0,Arjun Roy,37,Gorakhpur,UPI,5,Vivo Y51,2024-06-20,282160.0
+149,23,8,2025,Saturday,Xiaomi,4,50658.0,Sneha Sharma,30,Delhi,UPI,5,Redmi Note 10,2025-08-23,202632.0
+150,12,2,2024,Monday,Apple,5,109218.0,Kavita Jain,31,Mumbai,Credit Card,2,iPhone 14,2024-02-12,546090.0
+151,17,9,2025,Wednesday,Samsung,2,31420.0,Aarav Sharma,43,Lucknow,Debit Card,1,Galaxy S22,2025-09-17,62840.0
+152,24,7,2024,Wednesday,OnePlus,6,33625.0,Sanjay Thakur,34,Vadodara,Debit Card,1,OnePlus 10,2024-07-24,201750.0
+153,1,11,2025,Saturday,Xiaomi,3,19972.0,Simran Kaur,24,Hyderabad,UPI,1,Redmi Note 10,2025-11-01,59916.0
+154,2,8,2024,Friday,Samsung,7,21857.0,Amit Yadav,53,Coimbatore,UPI,5,Galaxy S21,2024-08-02,152999.0
+155,13,11,2024,Wednesday,Xiaomi,8,52359.0,Aarav Sharma,36,Hyderabad,Credit Card,3,Redmi Note 10,2024-11-13,418872.0
+156,28,4,2025,Monday,Samsung,8,41349.0,Manoj Siddiqui,29,Chennai,Debit Card,4,Galaxy S22,2025-04-28,330792.0
+157,2,4,2024,Tuesday,Xiaomi,9,18560.0,Sneha Sharma,49,Mumbai,Debit Card,2,Xiaomi 12,2024-04-02,167040.0
+158,11,2,2025,Tuesday,Samsung,2,73807.0,Manoj Siddiqui,50,Delhi,UPI,5,Galaxy S21,2025-02-11,147614.0
+159,4,1,2025,Saturday,Vivo,2,22173.0,Nisha Rao,24,Bengaluru,Credit Card,4,Vivo V23,2025-01-04,44346.0
+160,27,7,2025,Sunday,Samsung,9,14563.0,Anjali Gupta,21,Hyderabad,UPI,4,Galaxy S21,2025-07-27,131067.0
+161,29,12,2025,Monday,Samsung,4,23821.0,Rohit Kumar,19,Gorakhpur,Cash,3,Galaxy A51,2025-12-29,95284.0
+162,30,4,2025,Wednesday,OnePlus,1,54437.0,Rohit Kumar,50,Vadodara,Debit Card,4,OnePlus 11,2025-04-30,54437.0
+163,26,10,2024,Saturday,Apple,3,107633.0,Rohit Kumar,44,Vadodara,Credit Card,3,iPhone 13,2024-10-26,322899.0
+164,24,10,2024,Thursday,Apple,8,61874.0,Rahul Verma,52,Jodhpur,UPI,2,iPhone 12,2024-10-24,494992.0
+165,1,11,2024,Friday,Samsung,4,78970.0,Rohit Kumar,44,Jodhpur,Credit Card,3,Galaxy S21,2024-11-01,315880.0
+166,18,8,2025,Monday,Xiaomi,1,47997.0,Simran Kaur,35,Kolkata,Credit Card,2,Redmi Note 11,2025-08-18,47997.0
+167,22,8,2024,Thursday,Xiaomi,7,47874.0,Amit Yadav,43,Delhi,Debit Card,5,Redmi Note 10,2024-08-22,335118.0
+168,2,5,2024,Thursday,OnePlus,2,30976.0,Nisha Rao,49,Jodhpur,UPI,4,OnePlus 9,2024-05-02,61952.0
+169,1,9,2024,Sunday,Samsung,4,15689.0,Aditya Joshi,35,Hyderabad,Debit Card,4,Galaxy S22,2024-09-01,62756.0
+170,17,1,2024,Wednesday,Samsung,1,75322.0,Nisha Rao,57,Chennai,UPI,4,Galaxy Note 20,2024-01-17,75322.0
+171,18,3,2024,Monday,Apple,6,69464.0,Karan Rawat,56,Pune,UPI,3,iPhone 14,2024-03-18,416784.0
+172,6,3,2024,Wednesday,Vivo,5,29424.0,Amit Yadav,52,Bengaluru,UPI,5,Vivo Y51,2024-03-06,147120.0
+173,18,7,2025,Friday,OnePlus,8,61318.0,Sanjay Thakur,60,Jodhpur,UPI,2,OnePlus 10,2025-07-18,490544.0
+174,12,6,2025,Thursday,Xiaomi,4,14029.0,Rohit Kumar,34,Chennai,UPI,3,Redmi Note 11,2025-06-12,56116.0
+175,24,5,2025,Saturday,Vivo,2,34768.0,Pooja Mishra,22,Mumbai,Cash,1,Vivo Y51,2025-05-24,69536.0
+176,3,12,2024,Tuesday,Samsung,2,80512.0,Pooja Mishra,38,Coimbatore,UPI,2,Galaxy A51,2024-12-03,161024.0
+177,8,6,2025,Sunday,OnePlus,2,59518.0,Arjun Roy,50,Delhi,UPI,3,OnePlus 9,2025-06-08,119036.0
+178,27,4,2024,Saturday,Vivo,5,23560.0,Karan Rawat,51,Mumbai,UPI,3,Vivo T1,2024-04-27,117800.0
+179,20,10,2025,Monday,Apple,1,115135.0,Nisha Rao,34,Kolkata,UPI,5,iPhone 12,2025-10-20,115135.0
+180,1,1,2025,Wednesday,Samsung,4,50504.0,Sanjay Thakur,30,Gorakhpur,Debit Card,4,Galaxy A51,2025-01-01,202016.0
+181,16,11,2025,Sunday,Apple,8,104582.0,Neha Mehta,37,Hyderabad,Debit Card,3,iPhone 15,2025-11-16,836656.0
+182,21,4,2024,Sunday,Apple,7,110641.0,Kavita Jain,52,Delhi,UPI,3,iPhone 12,2024-04-21,774487.0
+183,29,12,2024,Sunday,Apple,6,104948.0,Priya Singh,20,Kolkata,Cash,4,iPhone 12,2024-12-29,629688.0
+184,24,5,2025,Saturday,Samsung,9,33013.0,Sanjay Thakur,32,Lucknow,Cash,4,Galaxy S22,2025-05-24,297117.0
+185,28,12,2024,Saturday,Vivo,8,12888.0,Priya Singh,27,Chennai,Debit Card,2,Vivo S1,2024-12-28,103104.0
+186,22,11,2024,Friday,Samsung,6,29398.0,Kavita Jain,52,Pune,UPI,3,Galaxy Note 20,2024-11-22,176388.0
+187,1,5,2024,Wednesday,Samsung,8,48710.0,Neha Mehta,38,Hyderabad,UPI,3,Galaxy S21,2024-05-01,389680.0
+188,5,10,2024,Saturday,OnePlus,2,46801.0,Meera Nair,21,Gorakhpur,Credit Card,1,OnePlus 10,2024-10-05,93602.0
+189,23,6,2024,Sunday,Xiaomi,8,35384.0,Rahul Verma,29,Delhi,Debit Card,5,Redmi Note 11,2024-06-23,283072.0
+190,8,8,2024,Thursday,Vivo,3,22038.0,Pooja Mishra,19,Gorakhpur,Cash,3,Vivo T1,2024-08-08,66114.0
+191,14,5,2025,Wednesday,Samsung,7,69443.0,Sanjay Thakur,38,Gorakhpur,Credit Card,2,Galaxy Note 20,2025-05-14,486101.0
+192,5,4,2025,Saturday,OnePlus,9,70050.0,Aarav Sharma,60,Jodhpur,UPI,4,OnePlus 11,2025-04-05,630450.0
+193,19,3,2025,Wednesday,Samsung,5,30011.0,Anjali Gupta,42,Gorakhpur,Cash,4,Galaxy Note 20,2025-03-19,150055.0
+194,21,9,2024,Saturday,Samsung,1,65766.0,Sneha Sharma,55,Coimbatore,Debit Card,5,Galaxy Note 20,2024-09-21,65766.0
+195,2,12,2025,Tuesday,OnePlus,4,56645.0,Amit Yadav,49,Delhi,Credit Card,1,OnePlus Nord,2025-12-02,226580.0
+196,5,3,2024,Tuesday,Vivo,4,26262.0,Neha Mehta,55,Coimbatore,Cash,3,Vivo S1,2024-03-05,105048.0
+197,7,9,2024,Saturday,Xiaomi,9,16861.0,Manoj Siddiqui,31,Vadodara,Credit Card,1,Xiaomi 12,2024-09-07,151749.0
+198,27,3,2024,Wednesday,Vivo,9,35243.0,Anjali Gupta,58,Kolkata,Credit Card,3,Vivo S1,2024-03-27,317187.0
+199,4,9,2024,Wednesday,Vivo,6,40701.0,Priya Singh,28,Chennai,Credit Card,3,Vivo S1,2024-09-04,244206.0
+200,4,12,2025,Thursday,Samsung,9,64694.0,Priya Singh,36,Pune,Cash,3,Galaxy A51,2025-12-04,582246.0
+201,24,9,2024,Tuesday,Samsung,4,79004.0,Sanjay Thakur,47,Hyderabad,Debit Card,5,Galaxy Note 20,2024-09-24,316016.0
+202,26,10,2025,Sunday,Samsung,4,83846.0,Meera Nair,30,Jodhpur,Credit Card,3,Galaxy A51,2025-10-26,335384.0
+203,27,12,2024,Friday,Apple,8,73164.0,Rohit Kumar,29,Coimbatore,UPI,3,iPhone 13,2024-12-27,585312.0
+204,26,5,2025,Monday,OnePlus,7,54379.0,Priya Singh,23,Coimbatore,UPI,1,OnePlus Nord,2025-05-26,380653.0
+205,30,11,2024,Saturday,Samsung,5,46597.0,Sneha Sharma,18,Hyderabad,UPI,2,Galaxy S22,2024-11-30,232985.0
+206,13,7,2024,Saturday,Vivo,5,41559.0,Meera Nair,39,Chennai,UPI,5,Vivo Y51,2024-07-13,207795.0
+207,12,7,2025,Saturday,Xiaomi,7,12409.0,Arjun Roy,60,Hyderabad,UPI,3,Redmi Note 10,2025-07-12,86863.0
+208,9,12,2025,Tuesday,Xiaomi,7,27382.0,Nisha Rao,27,Jodhpur,Credit Card,5,Redmi Note 11,2025-12-09,191674.0
+209,11,7,2024,Thursday,Samsung,5,75915.0,Anjali Gupta,36,Jodhpur,UPI,3,Galaxy S22,2024-07-11,379575.0
+210,23,7,2025,Wednesday,Vivo,1,18373.0,Manoj Siddiqui,58,Pune,UPI,3,Vivo Y51,2025-07-23,18373.0
+211,9,7,2024,Tuesday,OnePlus,1,62904.0,Sneha Sharma,51,Kolkata,Cash,3,OnePlus 10,2024-07-09,62904.0
+212,8,6,2025,Sunday,Xiaomi,2,25991.0,Simran Kaur,18,Delhi,UPI,3,Redmi Note 11,2025-06-08,51982.0
+213,30,7,2025,Wednesday,Xiaomi,5,54059.0,Riya Das,39,Bengaluru,Credit Card,1,Redmi Note 11,2025-07-30,270295.0
+214,24,11,2024,Sunday,OnePlus,6,68362.0,Amit Yadav,24,Kolkata,Debit Card,1,OnePlus Nord,2024-11-24,410172.0
+215,22,6,2025,Sunday,Xiaomi,8,22162.0,Arjun Roy,28,Mumbai,Credit Card,3,Xiaomi 12,2025-06-22,177296.0
+216,18,7,2024,Thursday,Apple,3,106616.0,Manoj Siddiqui,28,Kolkata,UPI,3,iPhone 12,2024-07-18,319848.0
+217,27,2,2024,Tuesday,Vivo,8,20116.0,Vikas Patel,44,Coimbatore,UPI,3,Vivo Y51,2024-02-27,160928.0
+218,11,3,2024,Monday,Apple,6,93509.0,Priya Singh,26,Pune,Credit Card,3,iPhone 12,2024-03-11,561054.0
+219,22,11,2024,Friday,Vivo,1,30730.0,Aarav Sharma,28,Hyderabad,Credit Card,2,Vivo S1,2024-11-22,30730.0
+220,21,10,2025,Tuesday,OnePlus,4,65287.0,Sanjay Thakur,27,Chennai,UPI,4,OnePlus 11,2025-10-21,261148.0
+221,3,4,2024,Wednesday,Vivo,3,9806.0,Anjali Gupta,33,Jodhpur,Credit Card,4,Vivo T1,2024-04-03,29418.0
+222,29,11,2024,Friday,Samsung,8,28071.0,Amit Yadav,46,Jodhpur,Credit Card,1,Galaxy S21,2024-11-29,224568.0
+223,29,5,2025,Thursday,Apple,9,101954.0,Simran Kaur,35,Coimbatore,UPI,3,iPhone 15,2025-05-29,917586.0
+224,27,5,2024,Monday,OnePlus,8,50121.0,Anjali Gupta,32,Lucknow,Credit Card,4,OnePlus Nord,2024-05-27,400968.0
+225,11,6,2025,Wednesday,Apple,5,84648.0,Neha Mehta,40,Pune,UPI,4,iPhone 14,2025-06-11,423240.0
+226,11,8,2024,Sunday,Apple,5,49416.0,Arjun Roy,44,Lucknow,UPI,2,iPhone 13,2024-08-11,247080.0
+227,14,8,2025,Thursday,Samsung,3,37424.0,Riya Das,18,Coimbatore,Debit Card,5,Galaxy S21,2025-08-14,112272.0
+228,27,2,2025,Thursday,Apple,7,114208.0,Simran Kaur,56,Chennai,UPI,4,iPhone 15,2025-02-27,799456.0
+229,3,2,2025,Monday,Samsung,1,14255.0,Aarav Sharma,57,Vadodara,Credit Card,3,Galaxy Note 20,2025-02-03,14255.0
+230,9,5,2024,Thursday,Vivo,3,22082.0,Pooja Mishra,43,Lucknow,Credit Card,4,Vivo T1,2024-05-09,66246.0
+231,4,12,2024,Wednesday,Samsung,2,80996.0,Pooja Mishra,42,Jodhpur,UPI,5,Galaxy S21,2024-12-04,161992.0
+232,18,9,2025,Thursday,Apple,5,49070.0,Manoj Siddiqui,47,Jodhpur,Debit Card,2,iPhone 15,2025-09-18,245350.0
+233,15,1,2024,Monday,Apple,3,104977.0,Priya Singh,36,Pune,UPI,1,iPhone 13,2024-01-15,314931.0
+234,8,7,2025,Tuesday,Samsung,2,30805.0,Priya Singh,33,Coimbatore,UPI,3,Galaxy S22,2025-07-08,61610.0
+235,26,12,2024,Thursday,Apple,4,114329.0,Nisha Rao,33,Vadodara,Debit Card,1,iPhone 14,2024-12-26,457316.0
+236,9,6,2025,Monday,Xiaomi,8,43065.0,Simran Kaur,24,Pune,Cash,5,Redmi Note 10,2025-06-09,344520.0
+237,29,4,2025,Tuesday,Apple,6,115857.0,Aditya Joshi,54,Bengaluru,Cash,5,iPhone 14,2025-04-29,695142.0
+238,11,11,2024,Monday,Samsung,8,27762.0,Anjali Gupta,31,Jodhpur,UPI,4,Galaxy S21,2024-11-11,222096.0
+239,13,8,2024,Tuesday,Samsung,9,50784.0,Meera Nair,30,Chennai,UPI,5,Galaxy S22,2024-08-13,457056.0
+240,3,4,2025,Thursday,Samsung,9,68887.0,Anjali Gupta,59,Hyderabad,Credit Card,1,Galaxy S21,2025-04-03,619983.0
+241,12,4,2024,Friday,Apple,4,64656.0,Simran Kaur,39,Kolkata,UPI,4,iPhone 15,2024-04-12,258624.0
+242,2,3,2025,Sunday,Apple,8,63459.0,Priya Singh,44,Bengaluru,UPI,3,iPhone 15,2025-03-02,507672.0
+243,10,3,2024,Sunday,OnePlus,9,19549.0,Sanjay Thakur,28,Chennai,Cash,2,OnePlus Nord,2024-03-10,175941.0
+244,20,4,2025,Sunday,Apple,9,121682.0,Amit Yadav,29,Lucknow,UPI,2,iPhone 13,2025-04-20,1095138.0
+245,4,4,2025,Friday,Vivo,4,32431.0,Aditya Joshi,49,Coimbatore,UPI,3,Vivo S1,2025-04-04,129724.0
+246,2,3,2024,Saturday,Vivo,3,29974.0,Amit Yadav,37,Pune,UPI,4,Vivo Y51,2024-03-02,89922.0
+247,7,7,2025,Monday,Samsung,6,66312.0,Nisha Rao,24,Vadodara,Credit Card,1,Galaxy S21,2025-07-07,397872.0
+248,30,10,2024,Wednesday,Samsung,9,50808.0,Pooja Mishra,53,Vadodara,Credit Card,4,Galaxy Note 20,2024-10-30,457272.0
+249,29,7,2025,Tuesday,Xiaomi,9,30378.0,Sneha Sharma,35,Hyderabad,Debit Card,5,Redmi Note 10,2025-07-29,273402.0
+250,31,1,2024,Wednesday,Xiaomi,6,29128.0,Priya Singh,46,Bengaluru,UPI,1,Redmi Note 10,2024-01-31,174768.0
+251,11,5,2024,Saturday,Samsung,2,58752.0,Simran Kaur,32,Coimbatore,UPI,5,Galaxy A51,2024-05-11,117504.0
+252,27,12,2024,Friday,Samsung,4,26712.0,Priya Singh,42,Delhi,Credit Card,4,Galaxy S21,2024-12-27,106848.0
+253,17,5,2024,Friday,Samsung,7,76829.0,Anjali Gupta,51,Mumbai,UPI,2,Galaxy A51,2024-05-17,537803.0
+254,29,8,2024,Thursday,Vivo,6,35788.0,Karan Rawat,56,Chennai,Credit Card,4,Vivo T1,2024-08-29,214728.0
+255,27,4,2025,Sunday,Xiaomi,4,24429.0,Anjali Gupta,26,Lucknow,Debit Card,4,Redmi Note 10,2025-04-27,97716.0
+256,15,4,2024,Monday,Samsung,4,54239.0,Rahul Verma,46,Hyderabad,Credit Card,4,Galaxy Note 20,2024-04-15,216956.0
+257,10,5,2025,Saturday,Samsung,1,22295.0,Manoj Siddiqui,57,Chennai,Credit Card,1,Galaxy A51,2025-05-10,22295.0
+258,16,3,2024,Saturday,OnePlus,3,73424.0,Simran Kaur,45,Lucknow,Debit Card,1,OnePlus Nord,2024-03-16,220272.0
+259,8,5,2024,Wednesday,Apple,7,117232.0,Arjun Roy,24,Chennai,UPI,4,iPhone 12,2024-05-08,820624.0
+260,5,3,2025,Wednesday,Vivo,3,39423.0,Sanjay Thakur,26,Pune,Debit Card,2,Vivo V23,2025-03-05,118269.0
+261,3,8,2025,Sunday,Xiaomi,9,23611.0,Rahul Verma,26,Coimbatore,Credit Card,2,Xiaomi 12,2025-08-03,212499.0
+262,4,5,2024,Saturday,Apple,1,58530.0,Vikas Patel,22,Kolkata,Credit Card,3,iPhone 15,2024-05-04,58530.0
+263,7,8,2024,Wednesday,Apple,6,61941.0,Rohit Kumar,50,Lucknow,Debit Card,4,iPhone 13,2024-08-07,371646.0
+264,7,11,2025,Friday,Apple,5,52200.0,Sanjay Thakur,59,Coimbatore,Credit Card,1,iPhone 12,2025-11-07,261000.0
+265,24,12,2025,Wednesday,OnePlus,8,24846.0,Karan Rawat,40,Mumbai,Credit Card,5,OnePlus 9,2025-12-24,198768.0
+266,28,2,2025,Friday,Apple,8,50704.0,Sneha Sharma,43,Hyderabad,UPI,3,iPhone 13,2025-02-28,405632.0
+267,22,11,2024,Friday,Apple,5,124186.0,Simran Kaur,51,Delhi,Cash,1,iPhone 12,2024-11-22,620930.0
+268,10,9,2024,Tuesday,Apple,6,50924.0,Aarav Sharma,35,Chennai,Credit Card,1,iPhone 12,2024-09-10,305544.0
+269,23,3,2025,Sunday,Apple,7,55603.0,Anjali Gupta,38,Delhi,UPI,5,iPhone 12,2025-03-23,389221.0
+270,7,3,2025,Friday,Vivo,5,36300.0,Arjun Roy,43,Chennai,Cash,1,Vivo V23,2025-03-07,181500.0
+271,3,8,2024,Saturday,Samsung,2,54358.0,Karan Rawat,31,Vadodara,Credit Card,3,Galaxy S22,2024-08-03,108716.0
+272,17,1,2024,Wednesday,Vivo,4,34556.0,Nisha Rao,20,Mumbai,Credit Card,4,Vivo Y51,2024-01-17,138224.0
+273,20,4,2024,Saturday,Vivo,3,29820.0,Riya Das,42,Delhi,UPI,3,Vivo Y51,2024-04-20,89460.0
+274,1,12,2025,Monday,Xiaomi,5,49463.0,Aditya Joshi,53,Chennai,Credit Card,2,Mi 11,2025-12-01,247315.0
+275,1,11,2024,Friday,Apple,6,96078.0,Riya Das,21,Mumbai,UPI,1,iPhone 13,2024-11-01,576468.0
+276,18,12,2024,Wednesday,Xiaomi,2,32540.0,Sneha Sharma,27,Pune,UPI,4,Mi 11,2024-12-18,65080.0
+277,7,12,2024,Saturday,Vivo,3,32521.0,Sneha Sharma,29,Lucknow,Credit Card,3,Vivo T1,2024-12-07,97563.0
+278,26,7,2025,Saturday,Apple,8,80791.0,Nisha Rao,52,Kolkata,UPI,1,iPhone 13,2025-07-26,646328.0
+279,17,2,2024,Saturday,Xiaomi,4,24265.0,Aarav Sharma,39,Gorakhpur,UPI,1,Redmi Note 11,2024-02-17,97060.0
+280,1,3,2024,Friday,Xiaomi,2,29980.0,Neha Mehta,40,Lucknow,Cash,3,Redmi Note 10,2024-03-01,59960.0
+281,20,7,2024,Saturday,Samsung,7,24389.0,Aarav Sharma,45,Coimbatore,UPI,1,Galaxy A51,2024-07-20,170723.0
+282,21,12,2024,Saturday,OnePlus,7,63405.0,Amit Yadav,29,Vadodara,Debit Card,2,OnePlus Nord,2024-12-21,443835.0
+283,5,5,2025,Monday,Samsung,8,31031.0,Riya Das,48,Mumbai,Debit Card,1,Galaxy Note 20,2025-05-05,248248.0
+284,24,12,2024,Tuesday,Vivo,7,14066.0,Priya Singh,19,Chennai,Credit Card,4,Vivo S1,2024-12-24,98462.0
+285,18,11,2024,Monday,OnePlus,9,32042.0,Pooja Mishra,22,Lucknow,Debit Card,4,OnePlus 11,2024-11-18,288378.0
+286,16,11,2025,Sunday,Samsung,6,73471.0,Meera Nair,53,Mumbai,Debit Card,4,Galaxy Note 20,2025-11-16,440826.0
+287,27,4,2024,Saturday,Xiaomi,3,23519.0,Sneha Sharma,46,Mumbai,UPI,1,Redmi Note 11,2024-04-27,70557.0
+288,21,2,2025,Friday,Samsung,8,62082.0,Sneha Sharma,25,Vadodara,Cash,2,Galaxy Note 20,2025-02-21,496656.0
+289,31,1,2025,Friday,Xiaomi,3,48252.0,Anjali Gupta,36,Chennai,UPI,2,Redmi Note 11,2025-01-31,144756.0
+290,12,12,2024,Thursday,Vivo,3,11565.0,Aditya Joshi,20,Hyderabad,Cash,4,Vivo T1,2024-12-12,34695.0
+291,13,8,2025,Wednesday,Apple,8,106202.0,Vikas Patel,46,Hyderabad,Credit Card,5,iPhone 15,2025-08-13,849616.0
+292,14,7,2024,Sunday,Samsung,8,34459.0,Manoj Siddiqui,50,Jodhpur,UPI,2,Galaxy A51,2024-07-14,275672.0
+293,28,11,2025,Friday,Samsung,4,27813.0,Aarav Sharma,29,Mumbai,UPI,4,Galaxy Note 20,2025-11-28,111252.0
+294,30,8,2024,Friday,Apple,7,100112.0,Arjun Roy,33,Mumbai,Debit Card,3,iPhone 13,2024-08-30,700784.0
+295,2,2,2025,Sunday,Apple,9,117784.0,Sneha Sharma,28,Delhi,UPI,5,iPhone 14,2025-02-02,1060056.0
+296,15,1,2025,Wednesday,Samsung,8,33536.0,Arjun Roy,34,Kolkata,UPI,1,Galaxy A51,2025-01-15,268288.0
+297,13,9,2025,Saturday,Apple,1,90507.0,Rahul Verma,29,Lucknow,UPI,5,iPhone 15,2025-09-13,90507.0
+298,16,11,2024,Saturday,Apple,6,68187.0,Kavita Jain,28,Hyderabad,Credit Card,3,iPhone 12,2024-11-16,409122.0
+299,27,7,2024,Saturday,Xiaomi,2,34051.0,Anjali Gupta,36,Mumbai,Debit Card,2,Mi 11,2024-07-27,68102.0
+300,16,1,2024,Tuesday,Xiaomi,8,37228.0,Priya Singh,54,Vadodara,Cash,1,Mi 11,2024-01-16,297824.0
+301,22,9,2024,Sunday,Xiaomi,1,36686.0,Amit Yadav,50,Bengaluru,Credit Card,5,Mi 11,2024-09-22,36686.0
+302,27,8,2025,Wednesday,Samsung,9,57519.0,Aarav Sharma,30,Gorakhpur,UPI,5,Galaxy A51,2025-08-27,517671.0
+303,8,1,2024,Monday,OnePlus,2,25699.0,Priya Singh,58,Hyderabad,UPI,1,OnePlus 11,2024-01-08,51398.0
+304,17,10,2025,Friday,Vivo,4,31887.0,Riya Das,27,Chennai,Credit Card,3,Vivo S1,2025-10-17,127548.0
+305,31,1,2025,Friday,Apple,3,98980.0,Amit Yadav,57,Jodhpur,Debit Card,4,iPhone 14,2025-01-31,296940.0
+306,12,4,2024,Friday,Apple,8,99607.0,Neha Mehta,31,Hyderabad,Cash,3,iPhone 14,2024-04-12,796856.0
+307,8,8,2024,Thursday,Xiaomi,4,11481.0,Aditya Joshi,41,Hyderabad,Credit Card,1,Redmi Note 11,2024-08-08,45924.0
+308,9,2,2025,Sunday,Apple,7,80747.0,Rahul Verma,26,Hyderabad,Credit Card,2,iPhone 15,2025-02-09,565229.0
+309,18,8,2024,Sunday,Vivo,1,22498.0,Neha Mehta,50,Kolkata,Credit Card,2,Vivo Y51,2024-08-18,22498.0
+310,20,3,2024,Wednesday,OnePlus,5,22942.0,Priya Singh,31,Chennai,Credit Card,2,OnePlus Nord,2024-03-20,114710.0
+311,1,5,2025,Thursday,Apple,9,62789.0,Pooja Mishra,55,Mumbai,Credit Card,5,iPhone 15,2025-05-01,565101.0
+312,6,5,2025,Tuesday,Apple,9,80277.0,Amit Yadav,21,Mumbai,Cash,2,iPhone 13,2025-05-06,722493.0
+313,27,3,2024,Wednesday,OnePlus,2,60346.0,Aarav Sharma,39,Vadodara,Credit Card,4,OnePlus 11,2024-03-27,120692.0
+314,24,7,2024,Wednesday,Vivo,4,16823.0,Sneha Sharma,24,Pune,Debit Card,5,Vivo T1,2024-07-24,67292.0
+315,27,6,2024,Thursday,Apple,4,111380.0,Kavita Jain,56,Mumbai,Credit Card,4,iPhone 15,2024-06-27,445520.0
+316,27,4,2025,Sunday,OnePlus,6,49111.0,Sneha Sharma,35,Mumbai,UPI,4,OnePlus Nord,2025-04-27,294666.0
+317,17,6,2025,Tuesday,OnePlus,5,61344.0,Nisha Rao,47,Kolkata,UPI,1,OnePlus 9,2025-06-17,306720.0
+318,15,6,2025,Sunday,Vivo,1,24594.0,Sanjay Thakur,55,Hyderabad,Credit Card,1,Vivo T1,2025-06-15,24594.0
+319,17,11,2025,Monday,Vivo,7,25473.0,Pooja Mishra,41,Gorakhpur,Credit Card,4,Vivo V23,2025-11-17,178311.0
+320,15,7,2025,Tuesday,Samsung,3,57240.0,Amit Yadav,20,Gorakhpur,Credit Card,4,Galaxy A51,2025-07-15,171720.0
+321,22,8,2024,Thursday,Apple,3,119238.0,Nisha Rao,27,Coimbatore,Cash,4,iPhone 14,2024-08-22,357714.0
+322,19,3,2024,Tuesday,Vivo,8,25230.0,Meera Nair,27,Chennai,UPI,3,Vivo T1,2024-03-19,201840.0
+323,25,3,2025,Tuesday,Samsung,7,50592.0,Rahul Verma,57,Coimbatore,Cash,3,Galaxy Note 20,2025-03-25,354144.0
+324,31,10,2025,Friday,Xiaomi,4,36294.0,Meera Nair,57,Jodhpur,Cash,1,Redmi Note 11,2025-10-31,145176.0
+325,13,12,2025,Saturday,Xiaomi,9,42663.0,Sanjay Thakur,38,Chennai,Credit Card,2,Xiaomi 12,2025-12-13,383967.0
+326,17,6,2024,Monday,Apple,4,50748.0,Rahul Verma,56,Pune,Credit Card,3,iPhone 12,2024-06-17,202992.0
+327,21,6,2024,Friday,Vivo,6,26018.0,Sneha Sharma,28,Jodhpur,UPI,1,Vivo S1,2024-06-21,156108.0
+328,28,1,2024,Sunday,Samsung,3,47156.0,Arjun Roy,47,Vadodara,Credit Card,1,Galaxy S22,2024-01-28,141468.0
+329,13,4,2024,Saturday,OnePlus,2,70536.0,Sneha Sharma,34,Delhi,Cash,1,OnePlus 10,2024-04-13,141072.0
+330,9,2,2025,Sunday,Samsung,5,48026.0,Manoj Siddiqui,28,Coimbatore,Debit Card,2,Galaxy S21,2025-02-09,240130.0
+331,3,2,2025,Monday,Vivo,6,24455.0,Sneha Sharma,28,Mumbai,Credit Card,5,Vivo V23,2025-02-03,146730.0
+332,28,9,2024,Saturday,Vivo,8,40753.0,Simran Kaur,36,Gorakhpur,UPI,4,Vivo T1,2024-09-28,326024.0
+333,14,8,2024,Wednesday,Samsung,4,44892.0,Rohit Kumar,32,Kolkata,Cash,5,Galaxy S22,2024-08-14,179568.0
+334,29,8,2025,Friday,Xiaomi,9,16501.0,Sneha Sharma,27,Mumbai,Cash,2,Redmi Note 11,2025-08-29,148509.0
+335,2,12,2024,Monday,Xiaomi,6,18195.0,Sneha Sharma,32,Bengaluru,UPI,3,Mi 11,2024-12-02,109170.0
+336,13,8,2025,Wednesday,Vivo,1,12141.0,Priya Singh,23,Vadodara,Debit Card,5,Vivo Y51,2025-08-13,12141.0
+337,5,12,2025,Friday,Xiaomi,7,8026.0,Karan Rawat,59,Vadodara,UPI,2,Redmi Note 11,2025-12-05,56182.0
+338,19,8,2024,Monday,OnePlus,6,42621.0,Sneha Sharma,34,Chennai,UPI,4,OnePlus 10,2024-08-19,255726.0
+339,28,5,2024,Tuesday,Samsung,4,68155.0,Aditya Joshi,22,Coimbatore,UPI,4,Galaxy S21,2024-05-28,272620.0
+340,27,11,2025,Thursday,Vivo,5,33205.0,Manoj Siddiqui,42,Hyderabad,UPI,5,Vivo V23,2025-11-27,166025.0
+341,9,4,2025,Wednesday,Apple,3,47571.0,Anjali Gupta,55,Pune,Debit Card,5,iPhone 14,2025-04-09,142713.0
+342,31,7,2024,Wednesday,Xiaomi,6,34789.0,Meera Nair,33,Bengaluru,Credit Card,4,Redmi Note 10,2024-07-31,208734.0
+343,30,3,2025,Sunday,Vivo,6,14091.0,Simran Kaur,54,Gorakhpur,UPI,3,Vivo T1,2025-03-30,84546.0
+344,11,1,2025,Saturday,Samsung,5,80699.0,Simran Kaur,44,Kolkata,Credit Card,5,Galaxy A51,2025-01-11,403495.0
+345,23,10,2025,Thursday,Apple,3,58389.0,Priya Singh,49,Jodhpur,Credit Card,4,iPhone 15,2025-10-23,175167.0
+346,6,7,2024,Saturday,OnePlus,4,53719.0,Arjun Roy,30,Bengaluru,UPI,2,OnePlus Nord,2024-07-06,214876.0
+347,25,12,2025,Thursday,Samsung,5,35815.0,Riya Das,19,Jodhpur,UPI,4,Galaxy A51,2025-12-25,179075.0
+348,15,11,2025,Saturday,Xiaomi,5,38154.0,Meera Nair,32,Jodhpur,Cash,3,Mi 11,2025-11-15,190770.0
+349,12,5,2024,Sunday,Apple,3,77981.0,Pooja Mishra,57,Kolkata,UPI,2,iPhone 13,2024-05-12,233943.0
+350,30,4,2024,Tuesday,OnePlus,6,61300.0,Simran Kaur,51,Lucknow,Cash,3,OnePlus Nord,2024-04-30,367800.0
+351,24,1,2025,Friday,Apple,3,63454.0,Amit Yadav,51,Delhi,UPI,4,iPhone 12,2025-01-24,190362.0
+352,2,2,2024,Friday,Apple,5,117464.0,Aarav Sharma,55,Chennai,Cash,5,iPhone 12,2024-02-02,587320.0
+353,6,8,2024,Tuesday,Xiaomi,2,31510.0,Rahul Verma,34,Vadodara,Debit Card,3,Xiaomi 12,2024-08-06,63020.0
+354,14,11,2024,Thursday,OnePlus,5,61098.0,Kavita Jain,31,Coimbatore,UPI,1,OnePlus 9,2024-11-14,305490.0
+355,9,12,2025,Tuesday,Apple,8,112979.0,Arjun Roy,57,Chennai,UPI,5,iPhone 13,2025-12-09,903832.0
+356,26,12,2025,Friday,Vivo,8,41962.0,Neha Mehta,42,Bengaluru,Debit Card,3,Vivo S1,2025-12-26,335696.0
+357,20,4,2024,Saturday,Xiaomi,7,18525.0,Simran Kaur,30,Bengaluru,Credit Card,2,Xiaomi 12,2024-04-20,129675.0
+358,13,10,2025,Monday,OnePlus,7,34353.0,Aarav Sharma,29,Coimbatore,Credit Card,4,OnePlus 10,2025-10-13,240471.0
+359,7,3,2024,Thursday,Samsung,1,30281.0,Aarav Sharma,55,Kolkata,UPI,2,Galaxy S21,2024-03-07,30281.0
+360,1,7,2025,Tuesday,Vivo,4,17675.0,Karan Rawat,20,Pune,UPI,2,Vivo V23,2025-07-01,70700.0
+361,10,9,2025,Wednesday,Xiaomi,6,35375.0,Manoj Siddiqui,20,Gorakhpur,Credit Card,5,Redmi Note 11,2025-09-10,212250.0
+362,13,10,2025,Monday,Xiaomi,8,54696.0,Sanjay Thakur,49,Kolkata,Debit Card,5,Xiaomi 12,2025-10-13,437568.0
+363,12,6,2024,Wednesday,Xiaomi,6,54544.0,Nisha Rao,18,Lucknow,UPI,3,Redmi Note 10,2024-06-12,327264.0
+364,15,10,2025,Wednesday,Vivo,8,26384.0,Anjali Gupta,25,Delhi,Cash,2,Vivo Y51,2025-10-15,211072.0
+365,25,3,2024,Monday,Apple,3,96122.0,Aditya Joshi,60,Pune,Cash,5,iPhone 13,2024-03-25,288366.0
+366,14,1,2025,Tuesday,OnePlus,2,67019.0,Pooja Mishra,36,Kolkata,UPI,1,OnePlus 10,2025-01-14,134038.0
+367,9,12,2024,Monday,OnePlus,1,71178.0,Aditya Joshi,49,Vadodara,UPI,4,OnePlus Nord,2024-12-09,71178.0
+368,18,8,2024,Sunday,Xiaomi,6,17581.0,Priya Singh,38,Hyderabad,UPI,3,Mi 11,2024-08-18,105486.0
+369,17,1,2024,Wednesday,Apple,6,87283.0,Aarav Sharma,21,Hyderabad,Credit Card,5,iPhone 13,2024-01-17,523698.0
+370,18,7,2025,Friday,Apple,3,111627.0,Sneha Sharma,25,Bengaluru,Credit Card,3,iPhone 14,2025-07-18,334881.0
+371,2,9,2024,Monday,Xiaomi,8,22250.0,Meera Nair,50,Bengaluru,Credit Card,5,Redmi Note 10,2024-09-02,178000.0
+372,28,4,2025,Monday,Apple,7,80185.0,Sneha Sharma,22,Lucknow,UPI,1,iPhone 15,2025-04-28,561295.0
+373,26,10,2024,Saturday,OnePlus,4,74181.0,Sanjay Thakur,43,Coimbatore,Cash,4,OnePlus 9,2024-10-26,296724.0
+374,30,9,2024,Monday,Samsung,3,83909.0,Arjun Roy,32,Delhi,Credit Card,1,Galaxy S21,2024-09-30,251727.0
+375,9,10,2025,Thursday,Xiaomi,7,50587.0,Rahul Verma,33,Pune,Credit Card,4,Xiaomi 12,2025-10-09,354109.0
+376,10,3,2024,Sunday,OnePlus,7,63512.0,Kavita Jain,58,Delhi,Credit Card,1,OnePlus 10,2024-03-10,444584.0
+377,22,6,2025,Sunday,Samsung,2,31646.0,Rahul Verma,44,Gorakhpur,UPI,5,Galaxy Note 20,2025-06-22,63292.0
+378,29,6,2025,Sunday,Samsung,3,35422.0,Rahul Verma,44,Mumbai,Cash,4,Galaxy A51,2025-06-29,106266.0
+379,4,10,2024,Friday,Vivo,5,27060.0,Riya Das,33,Bengaluru,Credit Card,1,Vivo V23,2024-10-04,135300.0
+380,10,7,2024,Wednesday,Vivo,5,27506.0,Anjali Gupta,34,Hyderabad,UPI,5,Vivo Y51,2024-07-10,137530.0
+381,4,1,2024,Thursday,Samsung,2,48902.0,Anjali Gupta,47,Gorakhpur,UPI,2,Galaxy A51,2024-01-04,97804.0
+382,15,11,2025,Saturday,Vivo,9,30010.0,Priya Singh,19,Mumbai,Credit Card,3,Vivo V23,2025-11-15,270090.0
+383,23,11,2025,Sunday,OnePlus,4,41274.0,Manoj Siddiqui,28,Vadodara,Credit Card,1,OnePlus Nord,2025-11-23,165096.0
+384,25,6,2024,Tuesday,Vivo,4,33723.0,Aarav Sharma,43,Kolkata,UPI,1,Vivo V23,2024-06-25,134892.0
+385,24,1,2024,Wednesday,Apple,1,71684.0,Rohit Kumar,44,Bengaluru,Debit Card,2,iPhone 15,2024-01-24,71684.0
+386,30,3,2024,Saturday,Samsung,8,36139.0,Riya Das,21,Chennai,Debit Card,3,Galaxy S21,2024-03-30,289112.0
+387,19,2,2024,Monday,Samsung,3,21287.0,Pooja Mishra,51,Coimbatore,UPI,3,Galaxy S22,2024-02-19,63861.0
+388,30,8,2025,Saturday,Apple,9,60097.0,Simran Kaur,41,Pune,Cash,5,iPhone 13,2025-08-30,540873.0
+389,13,10,2025,Monday,Apple,5,113042.0,Rohit Kumar,28,Pune,Credit Card,1,iPhone 14,2025-10-13,565210.0
+390,22,4,2024,Monday,Xiaomi,8,28975.0,Manoj Siddiqui,50,Jodhpur,Debit Card,4,Xiaomi 12,2024-04-22,231800.0
+391,29,6,2025,Sunday,Samsung,2,28634.0,Nisha Rao,60,Bengaluru,UPI,1,Galaxy A51,2025-06-29,57268.0
+392,11,5,2024,Saturday,OnePlus,2,61283.0,Neha Mehta,36,Chennai,UPI,2,OnePlus 9,2024-05-11,122566.0
+393,25,9,2024,Wednesday,Samsung,8,52441.0,Anjali Gupta,30,Bengaluru,Credit Card,1,Galaxy Note 20,2024-09-25,419528.0
+394,14,3,2025,Friday,Apple,8,46692.0,Riya Das,30,Delhi,UPI,1,iPhone 12,2025-03-14,373536.0
+395,10,6,2025,Tuesday,Xiaomi,5,22869.0,Riya Das,43,Delhi,Cash,3,Xiaomi 12,2025-06-10,114345.0
+396,1,10,2025,Wednesday,OnePlus,1,28089.0,Sneha Sharma,20,Pune,Credit Card,5,OnePlus 9,2025-10-01,28089.0
+397,2,2,2024,Friday,Samsung,9,59879.0,Riya Das,38,Kolkata,UPI,4,Galaxy S21,2024-02-02,538911.0
+398,23,5,2024,Thursday,Apple,4,67002.0,Priya Singh,19,Gorakhpur,Credit Card,5,iPhone 15,2024-05-23,268008.0
+399,24,7,2024,Wednesday,Apple,9,50195.0,Riya Das,19,Pune,Debit Card,3,iPhone 14,2024-07-24,451755.0
+400,14,8,2024,Wednesday,Vivo,8,10812.0,Sanjay Thakur,36,Delhi,Cash,1,Vivo Y51,2024-08-14,86496.0
+401,30,12,2025,Tuesday,Vivo,8,28197.0,Karan Rawat,50,Kolkata,Credit Card,2,Vivo T1,2025-12-30,225576.0
+402,22,7,2025,Tuesday,Samsung,7,13585.0,Nisha Rao,55,Gorakhpur,UPI,5,Galaxy Note 20,2025-07-22,95095.0
+403,22,8,2024,Thursday,Apple,7,112904.0,Amit Yadav,21,Mumbai,UPI,1,iPhone 12,2024-08-22,790328.0
+404,11,12,2025,Thursday,Vivo,5,14128.0,Sanjay Thakur,28,Lucknow,Debit Card,1,Vivo Y51,2025-12-11,70640.0
+405,30,12,2024,Monday,OnePlus,1,52574.0,Aditya Joshi,36,Pune,Cash,5,OnePlus 10,2024-12-30,52574.0
+406,1,1,2025,Wednesday,Vivo,4,23675.0,Sanjay Thakur,42,Delhi,Credit Card,1,Vivo Y51,2025-01-01,94700.0
+407,13,11,2024,Wednesday,Vivo,7,23614.0,Arjun Roy,60,Delhi,Debit Card,5,Vivo V23,2024-11-13,165298.0
+408,15,4,2024,Monday,Apple,8,50743.0,Manoj Siddiqui,47,Coimbatore,UPI,4,iPhone 13,2024-04-15,405944.0
+409,14,11,2025,Friday,Samsung,6,70601.0,Karan Rawat,41,Mumbai,Cash,4,Galaxy S21,2025-11-14,423606.0
+410,11,1,2024,Thursday,Samsung,7,77193.0,Sanjay Thakur,20,Kolkata,UPI,3,Galaxy S22,2024-01-11,540351.0
+411,7,5,2024,Tuesday,Xiaomi,1,8517.0,Aditya Joshi,21,Pune,UPI,1,Redmi Note 10,2024-05-07,8517.0
+412,16,6,2024,Sunday,OnePlus,5,28180.0,Vikas Patel,24,Lucknow,Credit Card,3,OnePlus 10,2024-06-16,140900.0
+413,23,7,2024,Tuesday,OnePlus,5,69523.0,Sneha Sharma,46,Gorakhpur,Credit Card,5,OnePlus 10,2024-07-23,347615.0
+414,6,4,2024,Saturday,OnePlus,9,49321.0,Aarav Sharma,32,Gorakhpur,Debit Card,5,OnePlus Nord,2024-04-06,443889.0
+415,14,1,2024,Sunday,OnePlus,3,26552.0,Rohit Kumar,28,Kolkata,UPI,3,OnePlus 10,2024-01-14,79656.0
+416,10,5,2025,Saturday,OnePlus,3,29559.0,Sneha Sharma,46,Mumbai,Debit Card,5,OnePlus 11,2025-05-10,88677.0
+417,9,12,2025,Tuesday,Apple,4,97799.0,Rohit Kumar,53,Chennai,Cash,4,iPhone 15,2025-12-09,391196.0
+418,30,3,2024,Saturday,Apple,2,102986.0,Rahul Verma,36,Hyderabad,Cash,1,iPhone 12,2024-03-30,205972.0
+419,4,8,2024,Sunday,Samsung,6,55758.0,Meera Nair,55,Kolkata,Debit Card,4,Galaxy A51,2024-08-04,334548.0
+420,5,1,2025,Sunday,Vivo,6,40454.0,Sneha Sharma,49,Gorakhpur,Credit Card,4,Vivo T1,2025-01-05,242724.0
+421,9,11,2025,Sunday,Apple,8,84525.0,Manoj Siddiqui,48,Lucknow,Credit Card,3,iPhone 15,2025-11-09,676200.0
+422,22,5,2025,Thursday,Xiaomi,9,22113.0,Neha Mehta,55,Kolkata,UPI,4,Redmi Note 11,2025-05-22,199017.0
+423,14,7,2025,Monday,Vivo,1,24749.0,Priya Singh,25,Gorakhpur,UPI,5,Vivo T1,2025-07-14,24749.0
+424,28,2,2025,Friday,Vivo,3,20869.0,Arjun Roy,50,Vadodara,Debit Card,3,Vivo T1,2025-02-28,62607.0
+425,31,10,2024,Thursday,Apple,3,62953.0,Meera Nair,59,Mumbai,Credit Card,2,iPhone 14,2024-10-31,188859.0
+426,26,5,2024,Sunday,Samsung,3,15355.0,Nisha Rao,60,Hyderabad,UPI,5,Galaxy S22,2024-05-26,46065.0
+427,23,9,2025,Tuesday,Apple,8,73177.0,Meera Nair,42,Jodhpur,UPI,5,iPhone 12,2025-09-23,585416.0
+428,10,8,2025,Sunday,Xiaomi,2,41436.0,Riya Das,50,Delhi,Credit Card,4,Mi 11,2025-08-10,82872.0
+429,19,1,2024,Friday,Vivo,1,9608.0,Simran Kaur,56,Chennai,Cash,4,Vivo S1,2024-01-19,9608.0
+430,6,6,2025,Friday,Xiaomi,8,28641.0,Rahul Verma,54,Chennai,UPI,1,Mi 11,2025-06-06,229128.0
+431,2,3,2024,Saturday,Samsung,9,59013.0,Kavita Jain,56,Delhi,Cash,3,Galaxy S22,2024-03-02,531117.0
+432,24,6,2025,Tuesday,Samsung,3,56560.0,Arjun Roy,53,Gorakhpur,Credit Card,1,Galaxy A51,2025-06-24,169680.0
+433,26,8,2025,Tuesday,Samsung,3,68696.0,Anjali Gupta,34,Mumbai,Cash,3,Galaxy S22,2025-08-26,206088.0
+434,5,4,2024,Friday,Xiaomi,5,46095.0,Neha Mehta,49,Kolkata,UPI,5,Redmi Note 11,2024-04-05,230475.0
+435,13,11,2024,Wednesday,Xiaomi,5,41450.0,Manoj Siddiqui,35,Vadodara,Credit Card,2,Redmi Note 10,2024-11-13,207250.0
+436,31,3,2024,Sunday,Apple,9,53223.0,Aarav Sharma,52,Mumbai,UPI,5,iPhone 12,2024-03-31,479007.0
+437,18,2,2025,Tuesday,OnePlus,4,45076.0,Aditya Joshi,52,Gorakhpur,UPI,1,OnePlus 11,2025-02-18,180304.0
+438,9,11,2025,Sunday,Apple,1,93273.0,Anjali Gupta,58,Bengaluru,Cash,1,iPhone 14,2025-11-09,93273.0
+439,29,2,2024,Thursday,OnePlus,4,31997.0,Sneha Sharma,43,Jodhpur,Credit Card,5,OnePlus 10,2024-02-29,127988.0
+440,17,10,2024,Thursday,Apple,6,48404.0,Amit Yadav,38,Kolkata,UPI,1,iPhone 12,2024-10-17,290424.0
+441,12,12,2025,Friday,Samsung,5,28322.0,Aditya Joshi,25,Hyderabad,Debit Card,4,Galaxy Note 20,2025-12-12,141610.0
+442,7,8,2024,Wednesday,Xiaomi,5,29380.0,Anjali Gupta,45,Gorakhpur,UPI,4,Redmi Note 11,2024-08-07,146900.0
+443,6,4,2024,Saturday,Apple,9,78114.0,Karan Rawat,42,Jodhpur,Credit Card,2,iPhone 12,2024-04-06,703026.0
+444,23,12,2024,Monday,Samsung,8,24896.0,Aditya Joshi,40,Mumbai,Debit Card,1,Galaxy A51,2024-12-23,199168.0
+445,6,1,2025,Monday,Samsung,3,72183.0,Aarav Sharma,47,Kolkata,Credit Card,2,Galaxy A51,2025-01-06,216549.0
+446,29,4,2025,Tuesday,Samsung,4,79576.0,Nisha Rao,54,Vadodara,Debit Card,1,Galaxy S22,2025-04-29,318304.0
+447,17,8,2024,Saturday,Xiaomi,7,17463.0,Anjali Gupta,24,Hyderabad,Credit Card,4,Mi 11,2024-08-17,122241.0
+448,29,11,2025,Saturday,Xiaomi,4,51690.0,Simran Kaur,36,Delhi,Cash,5,Redmi Note 11,2025-11-29,206760.0
+449,15,1,2025,Wednesday,OnePlus,4,19018.0,Priya Singh,49,Lucknow,Cash,5,OnePlus 10,2025-01-15,76072.0
+450,28,7,2024,Sunday,Samsung,2,79523.0,Rahul Verma,53,Gorakhpur,Cash,5,Galaxy S21,2024-07-28,159046.0
+451,2,12,2025,Tuesday,Vivo,3,40414.0,Nisha Rao,51,Chennai,UPI,4,Vivo V23,2025-12-02,121242.0
+452,7,11,2025,Friday,Samsung,7,12879.0,Aditya Joshi,52,Pune,Cash,5,Galaxy S22,2025-11-07,90153.0
+453,30,12,2024,Monday,Samsung,8,67701.0,Meera Nair,54,Kolkata,UPI,4,Galaxy Note 20,2024-12-30,541608.0
+454,19,1,2024,Friday,Apple,8,122617.0,Simran Kaur,59,Coimbatore,Debit Card,4,iPhone 14,2024-01-19,980936.0
+455,12,3,2025,Wednesday,OnePlus,3,69637.0,Pooja Mishra,44,Pune,UPI,5,OnePlus 9,2025-03-12,208911.0
+456,9,2,2025,Sunday,OnePlus,2,73331.0,Priya Singh,28,Gorakhpur,UPI,2,OnePlus 9,2025-02-09,146662.0
+457,18,4,2024,Thursday,Xiaomi,2,33865.0,Anjali Gupta,42,Bengaluru,Debit Card,3,Redmi Note 10,2024-04-18,67730.0
+458,8,4,2025,Tuesday,Vivo,4,11579.0,Manoj Siddiqui,48,Chennai,UPI,5,Vivo T1,2025-04-08,46316.0
+459,6,9,2025,Saturday,Vivo,5,37043.0,Amit Yadav,22,Vadodara,UPI,2,Vivo Y51,2025-09-06,185215.0
+460,18,3,2024,Monday,Vivo,9,29256.0,Pooja Mishra,50,Jodhpur,Cash,2,Vivo Y51,2024-03-18,263304.0
+461,12,6,2025,Thursday,Vivo,9,29286.0,Priya Singh,41,Kolkata,UPI,1,Vivo T1,2025-06-12,263574.0
+462,12,4,2024,Friday,Samsung,1,42459.0,Vikas Patel,58,Bengaluru,UPI,2,Galaxy S21,2024-04-12,42459.0
+463,1,7,2025,Tuesday,Apple,7,90747.0,Rohit Kumar,27,Kolkata,Credit Card,3,iPhone 14,2025-07-01,635229.0
+464,2,11,2024,Saturday,Apple,3,57286.0,Rahul Verma,56,Mumbai,UPI,5,iPhone 14,2024-11-02,171858.0
+465,5,1,2024,Friday,OnePlus,2,60167.0,Rahul Verma,37,Hyderabad,UPI,1,OnePlus 10,2024-01-05,120334.0
+466,7,12,2025,Sunday,Vivo,5,11475.0,Karan Rawat,42,Kolkata,UPI,4,Vivo V23,2025-12-07,57375.0
+467,1,5,2024,Wednesday,OnePlus,1,59598.0,Neha Mehta,46,Vadodara,UPI,4,OnePlus 10,2024-05-01,59598.0
+468,11,3,2025,Tuesday,Apple,4,112919.0,Sneha Sharma,42,Lucknow,UPI,5,iPhone 12,2025-03-11,451676.0
+469,12,5,2024,Sunday,Vivo,5,24591.0,Karan Rawat,56,Kolkata,UPI,4,Vivo V23,2024-05-12,122955.0
+470,13,11,2025,Thursday,Apple,3,85786.0,Priya Singh,25,Mumbai,Credit Card,1,iPhone 14,2025-11-13,257358.0
+471,23,6,2025,Monday,Samsung,6,34791.0,Aarav Sharma,49,Chennai,Credit Card,3,Galaxy S22,2025-06-23,208746.0
+472,10,8,2025,Sunday,Apple,5,122557.0,Rahul Verma,59,Gorakhpur,UPI,5,iPhone 15,2025-08-10,612785.0
+473,11,11,2024,Monday,Apple,8,103650.0,Vikas Patel,27,Hyderabad,UPI,5,iPhone 12,2024-11-11,829200.0
+474,7,12,2024,Saturday,OnePlus,2,39032.0,Meera Nair,28,Vadodara,Debit Card,4,OnePlus 9,2024-12-07,78064.0
+475,8,4,2025,Tuesday,Samsung,1,24761.0,Rohit Kumar,38,Lucknow,Credit Card,5,Galaxy Note 20,2025-04-08,24761.0
+476,27,7,2025,Sunday,Vivo,5,16246.0,Anjali Gupta,49,Pune,Credit Card,4,Vivo S1,2025-07-27,81230.0
+477,11,9,2025,Thursday,Vivo,3,24309.0,Rohit Kumar,59,Hyderabad,Credit Card,1,Vivo V23,2025-09-11,72927.0
+478,14,1,2024,Sunday,Samsung,7,80808.0,Neha Mehta,52,Chennai,UPI,5,Galaxy S22,2024-01-14,565656.0
+479,30,4,2025,Wednesday,Vivo,1,33227.0,Arjun Roy,52,Coimbatore,Debit Card,1,Vivo V23,2025-04-30,33227.0
+480,20,3,2024,Wednesday,Apple,6,62219.0,Amit Yadav,36,Coimbatore,Debit Card,2,iPhone 12,2024-03-20,373314.0
+481,29,7,2024,Monday,OnePlus,9,66995.0,Simran Kaur,45,Coimbatore,Debit Card,2,OnePlus 11,2024-07-29,602955.0
+482,29,8,2025,Friday,Xiaomi,1,25775.0,Kavita Jain,27,Lucknow,UPI,4,Redmi Note 11,2025-08-29,25775.0
+483,2,7,2024,Tuesday,Xiaomi,3,48031.0,Sanjay Thakur,37,Bengaluru,UPI,1,Redmi Note 10,2024-07-02,144093.0
+484,5,8,2025,Tuesday,Vivo,8,16976.0,Riya Das,26,Lucknow,UPI,4,Vivo T1,2025-08-05,135808.0
+485,4,12,2024,Wednesday,Apple,5,94493.0,Arjun Roy,19,Delhi,UPI,5,iPhone 14,2024-12-04,472465.0
+486,19,6,2024,Wednesday,OnePlus,2,70821.0,Sanjay Thakur,54,Hyderabad,UPI,4,OnePlus Nord,2024-06-19,141642.0
+487,1,9,2024,Sunday,Samsung,2,30826.0,Nisha Rao,52,Hyderabad,Credit Card,2,Galaxy A51,2024-09-01,61652.0
+488,22,1,2025,Wednesday,Apple,7,100434.0,Anjali Gupta,39,Chennai,UPI,5,iPhone 12,2025-01-22,703038.0
+489,13,7,2025,Sunday,Samsung,8,84074.0,Rahul Verma,18,Chennai,Debit Card,2,Galaxy S22,2025-07-13,672592.0
+490,18,3,2025,Tuesday,Xiaomi,4,15078.0,Rahul Verma,21,Kolkata,UPI,4,Redmi Note 11,2025-03-18,60312.0
+491,13,11,2025,Thursday,Vivo,5,11917.0,Kavita Jain,22,Hyderabad,UPI,3,Vivo S1,2025-11-13,59585.0
+492,26,9,2025,Friday,Xiaomi,8,39687.0,Riya Das,48,Jodhpur,Debit Card,1,Redmi Note 11,2025-09-26,317496.0
+493,4,7,2025,Friday,Xiaomi,2,23967.0,Anjali Gupta,26,Hyderabad,Cash,1,Xiaomi 12,2025-07-04,47934.0
+494,16,3,2025,Sunday,Apple,2,50699.0,Amit Yadav,28,Pune,UPI,1,iPhone 13,2025-03-16,101398.0
+495,30,7,2024,Tuesday,OnePlus,7,45092.0,Anjali Gupta,55,Jodhpur,Credit Card,5,OnePlus Nord,2024-07-30,315644.0
+496,28,10,2024,Monday,Samsung,2,67026.0,Aditya Joshi,55,Mumbai,UPI,5,Galaxy Note 20,2024-10-28,134052.0
+497,27,3,2024,Wednesday,Vivo,7,18409.0,Manoj Siddiqui,50,Bengaluru,UPI,3,Vivo Y51,2024-03-27,128863.0
+498,30,9,2024,Monday,Apple,5,71804.0,Kavita Jain,31,Gorakhpur,Credit Card,5,iPhone 14,2024-09-30,359020.0
+499,8,11,2025,Saturday,OnePlus,9,66205.0,Amit Yadav,42,Coimbatore,UPI,1,OnePlus 9,2025-11-08,595845.0
+500,7,11,2024,Thursday,Samsung,1,49965.0,Pooja Mishra,26,Lucknow,Credit Card,5,Galaxy S22,2024-11-07,49965.0
+501,24,3,2024,Sunday,Apple,9,112419.0,Rahul Verma,54,Jodhpur,UPI,2,iPhone 13,2024-03-24,1011771.0
+502,21,4,2025,Monday,Samsung,3,44586.0,Meera Nair,21,Vadodara,Cash,1,Galaxy A51,2025-04-21,133758.0
+503,4,12,2025,Thursday,Apple,1,121238.0,Karan Rawat,50,Jodhpur,Cash,4,iPhone 15,2025-12-04,121238.0
+504,26,9,2025,Friday,Apple,7,97064.0,Riya Das,39,Delhi,UPI,2,iPhone 13,2025-09-26,679448.0
+505,19,7,2024,Friday,Vivo,5,12824.0,Vikas Patel,50,Delhi,UPI,2,Vivo Y51,2024-07-19,64120.0
+506,27,11,2024,Wednesday,Samsung,8,76612.0,Anjali Gupta,37,Gorakhpur,Credit Card,4,Galaxy S21,2024-11-27,612896.0
+507,23,1,2025,Thursday,OnePlus,1,45888.0,Sanjay Thakur,24,Hyderabad,Cash,2,OnePlus 10,2025-01-23,45888.0
+508,30,6,2024,Sunday,Samsung,1,22339.0,Pooja Mishra,50,Chennai,Cash,4,Galaxy S21,2024-06-30,22339.0
+509,15,7,2024,Monday,Xiaomi,6,15176.0,Simran Kaur,45,Mumbai,Cash,1,Mi 11,2024-07-15,91056.0
+510,22,6,2024,Saturday,Vivo,8,31689.0,Aarav Sharma,37,Pune,Credit Card,1,Vivo Y51,2024-06-22,253512.0
+511,28,12,2025,Sunday,Vivo,4,10563.0,Anjali Gupta,34,Kolkata,UPI,2,Vivo Y51,2025-12-28,42252.0
+512,29,6,2025,Sunday,Vivo,8,18457.0,Aditya Joshi,32,Mumbai,Credit Card,4,Vivo V23,2025-06-29,147656.0
+513,6,9,2025,Saturday,Vivo,9,13613.0,Sneha Sharma,38,Pune,UPI,2,Vivo S1,2025-09-06,122517.0
+514,19,8,2025,Tuesday,OnePlus,8,43141.0,Rahul Verma,29,Mumbai,Cash,1,OnePlus 9,2025-08-19,345128.0
+515,2,12,2025,Tuesday,Samsung,5,42248.0,Aditya Joshi,30,Chennai,UPI,4,Galaxy S22,2025-12-02,211240.0
+516,17,3,2024,Sunday,Apple,7,86750.0,Amit Yadav,29,Hyderabad,UPI,3,iPhone 14,2024-03-17,607250.0
+517,6,10,2025,Monday,Xiaomi,5,21143.0,Anjali Gupta,18,Chennai,Credit Card,3,Mi 11,2025-10-06,105715.0
+518,18,2,2024,Sunday,Xiaomi,7,9506.0,Riya Das,57,Bengaluru,Credit Card,2,Mi 11,2024-02-18,66542.0
+519,13,12,2024,Friday,Apple,6,94151.0,Priya Singh,28,Bengaluru,Credit Card,1,iPhone 14,2024-12-13,564906.0
+520,10,3,2025,Monday,Samsung,5,39281.0,Aarav Sharma,25,Jodhpur,Credit Card,1,Galaxy S21,2025-03-10,196405.0
+521,18,9,2024,Wednesday,OnePlus,4,55126.0,Aarav Sharma,24,Chennai,Debit Card,4,OnePlus Nord,2024-09-18,220504.0
+522,16,4,2024,Tuesday,Xiaomi,6,13107.0,Sneha Sharma,60,Bengaluru,Debit Card,1,Xiaomi 12,2024-04-16,78642.0
+523,20,5,2024,Monday,OnePlus,7,18785.0,Priya Singh,38,Kolkata,Debit Card,2,OnePlus Nord,2024-05-20,131495.0
+524,25,8,2025,Monday,Vivo,9,17193.0,Simran Kaur,32,Pune,Credit Card,5,Vivo S1,2025-08-25,154737.0
+525,20,8,2024,Tuesday,Vivo,6,24066.0,Anjali Gupta,35,Hyderabad,Credit Card,2,Vivo S1,2024-08-20,144396.0
+526,14,8,2024,Wednesday,Samsung,1,40767.0,Sneha Sharma,21,Jodhpur,Credit Card,4,Galaxy S21,2024-08-14,40767.0
+527,5,11,2025,Wednesday,OnePlus,6,64188.0,Aarav Sharma,31,Chennai,Credit Card,2,OnePlus 11,2025-11-05,385128.0
+528,15,4,2024,Monday,Samsung,3,39582.0,Pooja Mishra,28,Lucknow,UPI,5,Galaxy A51,2024-04-15,118746.0
+529,31,10,2025,Friday,Xiaomi,1,32931.0,Aditya Joshi,52,Bengaluru,Credit Card,5,Xiaomi 12,2025-10-31,32931.0
+530,4,11,2025,Tuesday,Samsung,1,55327.0,Amit Yadav,20,Kolkata,UPI,3,Galaxy A51,2025-11-04,55327.0
+531,13,3,2025,Thursday,Vivo,6,9720.0,Sneha Sharma,36,Kolkata,UPI,4,Vivo Y51,2025-03-13,58320.0
+532,1,5,2024,Wednesday,Xiaomi,9,32211.0,Rohit Kumar,51,Chennai,Debit Card,3,Redmi Note 11,2024-05-01,289899.0
+533,23,4,2024,Tuesday,Vivo,5,20379.0,Pooja Mishra,53,Jodhpur,UPI,5,Vivo T1,2024-04-23,101895.0
+534,27,7,2024,Saturday,OnePlus,5,42013.0,Priya Singh,40,Hyderabad,Credit Card,2,OnePlus 11,2024-07-27,210065.0
+535,26,2,2025,Wednesday,Samsung,1,19321.0,Meera Nair,27,Hyderabad,Credit Card,5,Galaxy S22,2025-02-26,19321.0
+536,22,4,2024,Monday,Vivo,7,34833.0,Nisha Rao,32,Lucknow,UPI,4,Vivo Y51,2024-04-22,243831.0
+537,29,11,2024,Friday,Samsung,1,80796.0,Amit Yadav,27,Chennai,Debit Card,4,Galaxy Note 20,2024-11-29,80796.0
+538,25,3,2024,Monday,Samsung,8,13625.0,Meera Nair,46,Lucknow,UPI,2,Galaxy S21,2024-03-25,109000.0
+539,29,1,2025,Wednesday,Samsung,8,55900.0,Amit Yadav,30,Mumbai,Debit Card,5,Galaxy Note 20,2025-01-29,447200.0
+540,16,1,2024,Tuesday,Apple,9,106108.0,Rahul Verma,45,Lucknow,Cash,4,iPhone 12,2024-01-16,954972.0
+541,2,6,2025,Monday,Apple,3,67784.0,Sanjay Thakur,46,Chennai,UPI,5,iPhone 15,2025-06-02,203352.0
+542,10,2,2024,Saturday,Xiaomi,2,45015.0,Meera Nair,58,Bengaluru,UPI,5,Xiaomi 12,2024-02-10,90030.0
+543,22,5,2024,Wednesday,Vivo,3,29868.0,Amit Yadav,33,Hyderabad,UPI,1,Vivo V23,2024-05-22,89604.0
+544,7,5,2024,Tuesday,Xiaomi,8,51671.0,Riya Das,59,Hyderabad,Credit Card,5,Mi 11,2024-05-07,413368.0
+545,30,8,2025,Saturday,Apple,2,123481.0,Priya Singh,35,Delhi,UPI,5,iPhone 15,2025-08-30,246962.0
+546,9,2,2024,Friday,Samsung,8,15091.0,Manoj Siddiqui,47,Lucknow,Debit Card,2,Galaxy S22,2024-02-09,120728.0
+547,9,11,2024,Saturday,Apple,2,80595.0,Simran Kaur,46,Kolkata,UPI,5,iPhone 13,2024-11-09,161190.0
+548,8,3,2025,Saturday,Xiaomi,1,33708.0,Arjun Roy,53,Pune,Debit Card,3,Xiaomi 12,2025-03-08,33708.0
+549,12,1,2025,Sunday,OnePlus,2,26364.0,Riya Das,38,Delhi,UPI,2,OnePlus 10,2025-01-12,52728.0
+550,12,5,2025,Monday,Samsung,7,36549.0,Arjun Roy,52,Gorakhpur,Debit Card,2,Galaxy Note 20,2025-05-12,255843.0
+551,10,8,2025,Sunday,Xiaomi,6,54420.0,Riya Das,33,Pune,UPI,2,Redmi Note 10,2025-08-10,326520.0
+552,14,10,2024,Monday,Apple,4,46298.0,Aditya Joshi,39,Mumbai,Credit Card,1,iPhone 12,2024-10-14,185192.0
+553,28,8,2025,Thursday,Samsung,6,45033.0,Priya Singh,39,Chennai,Credit Card,4,Galaxy A51,2025-08-28,270198.0
+554,20,8,2024,Tuesday,Apple,6,112413.0,Pooja Mishra,48,Vadodara,UPI,4,iPhone 12,2024-08-20,674478.0
+555,20,12,2025,Saturday,Samsung,5,35645.0,Vikas Patel,44,Bengaluru,Debit Card,4,Galaxy S22,2025-12-20,178225.0
+556,3,1,2025,Friday,Xiaomi,5,30551.0,Karan Rawat,21,Pune,UPI,3,Redmi Note 10,2025-01-03,152755.0
+557,22,6,2025,Sunday,OnePlus,1,73749.0,Rahul Verma,52,Pune,Credit Card,2,OnePlus 9,2025-06-22,73749.0
+558,1,10,2025,Wednesday,Apple,3,82990.0,Amit Yadav,50,Jodhpur,Credit Card,4,iPhone 13,2025-10-01,248970.0
+559,2,8,2025,Saturday,Vivo,5,13320.0,Meera Nair,22,Coimbatore,Credit Card,5,Vivo Y51,2025-08-02,66600.0
+560,14,9,2025,Sunday,Xiaomi,2,10430.0,Rahul Verma,59,Kolkata,UPI,1,Redmi Note 10,2025-09-14,20860.0
+561,27,1,2025,Monday,OnePlus,5,71889.0,Manoj Siddiqui,46,Bengaluru,UPI,2,OnePlus 10,2025-01-27,359445.0
+562,1,2,2024,Thursday,Vivo,2,17771.0,Simran Kaur,21,Mumbai,UPI,5,Vivo T1,2024-02-01,35542.0
+563,26,12,2024,Thursday,Samsung,8,48797.0,Pooja Mishra,39,Bengaluru,UPI,5,Galaxy Note 20,2024-12-26,390376.0
+564,12,5,2024,Sunday,Vivo,1,11993.0,Aarav Sharma,53,Vadodara,UPI,5,Vivo Y51,2024-05-12,11993.0
+565,11,10,2025,Saturday,Samsung,1,42927.0,Aarav Sharma,30,Delhi,Debit Card,1,Galaxy S22,2025-10-11,42927.0
+566,22,6,2024,Saturday,OnePlus,6,71016.0,Anjali Gupta,58,Coimbatore,Credit Card,3,OnePlus 9,2024-06-22,426096.0
+567,15,6,2024,Saturday,Samsung,2,48676.0,Rahul Verma,35,Lucknow,Credit Card,1,Galaxy S22,2024-06-15,97352.0
+568,1,7,2024,Monday,Xiaomi,4,53644.0,Sneha Sharma,27,Delhi,UPI,5,Xiaomi 12,2024-07-01,214576.0
+569,14,4,2025,Monday,Apple,3,65707.0,Priya Singh,33,Mumbai,UPI,3,iPhone 15,2025-04-14,197121.0
+570,21,2,2025,Friday,Samsung,2,48832.0,Priya Singh,40,Pune,Credit Card,2,Galaxy Note 20,2025-02-21,97664.0
+571,24,11,2025,Monday,OnePlus,7,66994.0,Aditya Joshi,47,Bengaluru,UPI,1,OnePlus 10,2025-11-24,468958.0
+572,31,10,2024,Thursday,Vivo,7,23792.0,Manoj Siddiqui,57,Delhi,UPI,4,Vivo Y51,2024-10-31,166544.0
+573,25,7,2024,Thursday,Samsung,3,32402.0,Aarav Sharma,26,Pune,Credit Card,5,Galaxy A51,2024-07-25,97206.0
+574,6,2,2024,Tuesday,OnePlus,7,66762.0,Manoj Siddiqui,59,Pune,Credit Card,5,OnePlus Nord,2024-02-06,467334.0
+575,6,1,2024,Saturday,Xiaomi,7,26325.0,Rahul Verma,40,Bengaluru,Debit Card,5,Xiaomi 12,2024-01-06,184275.0
+576,30,9,2024,Monday,Samsung,5,50743.0,Vikas Patel,23,Gorakhpur,UPI,5,Galaxy S21,2024-09-30,253715.0
+577,7,11,2025,Friday,Vivo,6,41226.0,Aarav Sharma,57,Chennai,Credit Card,4,Vivo T1,2025-11-07,247356.0
+578,17,1,2025,Friday,Vivo,9,15154.0,Sneha Sharma,33,Bengaluru,UPI,5,Vivo Y51,2025-01-17,136386.0
+579,15,10,2025,Wednesday,Vivo,5,18946.0,Rahul Verma,44,Pune,UPI,5,Vivo V23,2025-10-15,94730.0
+580,15,3,2024,Friday,Samsung,4,14268.0,Vikas Patel,48,Coimbatore,Cash,3,Galaxy A51,2024-03-15,57072.0
+581,9,3,2024,Saturday,Samsung,5,40604.0,Pooja Mishra,18,Gorakhpur,UPI,4,Galaxy S21,2024-03-09,203020.0
+582,1,9,2025,Monday,OnePlus,8,29410.0,Neha Mehta,27,Delhi,Credit Card,5,OnePlus 10,2025-09-01,235280.0
+583,19,3,2024,Tuesday,OnePlus,7,56762.0,Manoj Siddiqui,47,Jodhpur,Credit Card,1,OnePlus 10,2024-03-19,397334.0
+584,7,2,2024,Wednesday,Xiaomi,1,16522.0,Arjun Roy,31,Mumbai,UPI,4,Mi 11,2024-02-07,16522.0
+585,22,10,2024,Tuesday,OnePlus,5,56465.0,Arjun Roy,18,Gorakhpur,Debit Card,2,OnePlus 10,2024-10-22,282325.0
+586,7,11,2025,Friday,Xiaomi,7,20383.0,Riya Das,19,Mumbai,Credit Card,1,Mi 11,2025-11-07,142681.0
+587,18,5,2025,Sunday,Xiaomi,3,24695.0,Karan Rawat,53,Lucknow,Cash,1,Redmi Note 11,2025-05-18,74085.0
+588,13,3,2024,Wednesday,Xiaomi,9,24396.0,Pooja Mishra,24,Coimbatore,Credit Card,1,Mi 11,2024-03-13,219564.0
+589,3,9,2025,Wednesday,Vivo,8,32653.0,Rohit Kumar,22,Chennai,Debit Card,5,Vivo S1,2025-09-03,261224.0
+590,8,9,2025,Monday,Samsung,8,46055.0,Pooja Mishra,42,Lucknow,UPI,4,Galaxy S21,2025-09-08,368440.0
+591,8,8,2025,Friday,Samsung,1,38375.0,Aarav Sharma,23,Vadodara,Credit Card,1,Galaxy S22,2025-08-08,38375.0
+592,21,10,2025,Tuesday,Vivo,6,37137.0,Meera Nair,46,Vadodara,Cash,4,Vivo Y51,2025-10-21,222822.0
+593,24,6,2024,Monday,Samsung,5,53752.0,Neha Mehta,41,Gorakhpur,UPI,4,Galaxy A51,2024-06-24,268760.0
+594,17,12,2025,Wednesday,Samsung,6,27609.0,Nisha Rao,45,Hyderabad,UPI,3,Galaxy S21,2025-12-17,165654.0
+595,22,8,2024,Thursday,Vivo,8,38703.0,Meera Nair,39,Gorakhpur,Debit Card,4,Vivo Y51,2024-08-22,309624.0
+596,9,8,2025,Saturday,Samsung,4,37013.0,Pooja Mishra,51,Coimbatore,Credit Card,5,Galaxy S21,2025-08-09,148052.0
+597,27,2,2025,Thursday,Apple,5,48118.0,Kavita Jain,45,Bengaluru,Cash,3,iPhone 14,2025-02-27,240590.0
+598,23,7,2025,Wednesday,Xiaomi,7,31246.0,Pooja Mishra,35,Chennai,Credit Card,4,Redmi Note 11,2025-07-23,218722.0
+599,3,4,2025,Thursday,OnePlus,7,25064.0,Rahul Verma,18,Jodhpur,Debit Card,3,OnePlus 10,2025-04-03,175448.0
+600,14,4,2025,Monday,Apple,7,64077.0,Aarav Sharma,29,Kolkata,Debit Card,2,iPhone 15,2025-04-14,448539.0
+601,26,3,2025,Wednesday,Apple,4,104769.0,Rahul Verma,23,Lucknow,Credit Card,5,iPhone 14,2025-03-26,419076.0
+602,23,7,2025,Wednesday,Samsung,9,21545.0,Sanjay Thakur,18,Hyderabad,UPI,3,Galaxy S21,2025-07-23,193905.0
+603,24,6,2025,Tuesday,Xiaomi,1,45927.0,Pooja Mishra,29,Jodhpur,UPI,4,Mi 11,2025-06-24,45927.0
+604,8,4,2024,Monday,Xiaomi,5,52035.0,Amit Yadav,26,Kolkata,Credit Card,4,Xiaomi 12,2024-04-08,260175.0
+605,26,8,2025,Tuesday,Apple,6,93523.0,Vikas Patel,21,Gorakhpur,Debit Card,4,iPhone 12,2025-08-26,561138.0
+606,26,1,2025,Sunday,Xiaomi,1,41387.0,Anjali Gupta,31,Bengaluru,Credit Card,4,Redmi Note 10,2025-01-26,41387.0
+607,24,8,2024,Saturday,Apple,5,102087.0,Kavita Jain,39,Jodhpur,UPI,4,iPhone 13,2024-08-24,510435.0
+608,10,1,2025,Friday,Samsung,6,84475.0,Meera Nair,25,Vadodara,UPI,3,Galaxy S22,2025-01-10,506850.0
+609,7,12,2025,Sunday,OnePlus,6,37468.0,Sneha Sharma,29,Kolkata,Credit Card,4,OnePlus Nord,2025-12-07,224808.0
+610,18,9,2025,Thursday,Apple,2,58028.0,Arjun Roy,18,Mumbai,Debit Card,3,iPhone 14,2025-09-18,116056.0
+611,1,9,2025,Monday,Apple,3,86533.0,Amit Yadav,20,Gorakhpur,UPI,2,iPhone 12,2025-09-01,259599.0
+612,4,12,2024,Wednesday,Samsung,3,50927.0,Aarav Sharma,24,Delhi,Credit Card,4,Galaxy Note 20,2024-12-04,152781.0
+613,27,7,2025,Sunday,Vivo,6,14871.0,Sanjay Thakur,37,Vadodara,Cash,5,Vivo T1,2025-07-27,89226.0
+614,8,10,2024,Tuesday,OnePlus,3,52947.0,Sneha Sharma,46,Chennai,Debit Card,4,OnePlus Nord,2024-10-08,158841.0
+615,16,5,2025,Friday,OnePlus,6,18805.0,Rohit Kumar,51,Gorakhpur,UPI,4,OnePlus Nord,2025-05-16,112830.0
+616,12,4,2025,Saturday,Apple,7,119214.0,Aarav Sharma,45,Vadodara,Debit Card,5,iPhone 12,2025-04-12,834498.0
+617,1,7,2024,Monday,Apple,8,66166.0,Pooja Mishra,44,Lucknow,Credit Card,2,iPhone 14,2024-07-01,529328.0
+618,13,7,2024,Saturday,Xiaomi,2,9859.0,Riya Das,58,Bengaluru,Cash,1,Mi 11,2024-07-13,19718.0
+619,14,2,2024,Wednesday,Samsung,9,19902.0,Amit Yadav,28,Mumbai,UPI,2,Galaxy Note 20,2024-02-14,179118.0
+620,12,4,2024,Friday,OnePlus,2,31694.0,Sneha Sharma,52,Coimbatore,Credit Card,4,OnePlus 11,2024-04-12,63388.0
+621,12,11,2024,Tuesday,Xiaomi,1,20873.0,Rahul Verma,58,Mumbai,Credit Card,5,Mi 11,2024-11-12,20873.0
+622,15,12,2024,Sunday,Apple,1,47624.0,Sanjay Thakur,42,Chennai,UPI,3,iPhone 15,2024-12-15,47624.0
+623,30,4,2024,Tuesday,Xiaomi,2,21129.0,Aditya Joshi,54,Pune,Credit Card,4,Mi 11,2024-04-30,42258.0
+624,31,10,2024,Thursday,Apple,8,60435.0,Sanjay Thakur,23,Lucknow,Credit Card,1,iPhone 13,2024-10-31,483480.0
+625,17,3,2025,Monday,Samsung,2,39639.0,Karan Rawat,55,Gorakhpur,Credit Card,4,Galaxy Note 20,2025-03-17,79278.0
+626,19,6,2024,Wednesday,Vivo,7,21710.0,Karan Rawat,42,Jodhpur,UPI,4,Vivo S1,2024-06-19,151970.0
+627,4,9,2024,Wednesday,Vivo,4,20187.0,Nisha Rao,27,Lucknow,Credit Card,3,Vivo T1,2024-09-04,80748.0
+628,25,9,2024,Wednesday,Xiaomi,1,23412.0,Manoj Siddiqui,20,Lucknow,UPI,4,Mi 11,2024-09-25,23412.0
+629,4,1,2025,Saturday,Vivo,4,11961.0,Vikas Patel,48,Jodhpur,Debit Card,3,Vivo S1,2025-01-04,47844.0
+630,24,9,2024,Tuesday,OnePlus,1,19436.0,Anjali Gupta,36,Mumbai,Debit Card,3,OnePlus 10,2024-09-24,19436.0
+631,22,6,2025,Sunday,OnePlus,5,29520.0,Pooja Mishra,31,Hyderabad,UPI,4,OnePlus 9,2025-06-22,147600.0
+632,27,8,2024,Tuesday,Vivo,6,33970.0,Sneha Sharma,34,Coimbatore,UPI,4,Vivo S1,2024-08-27,203820.0
+633,13,11,2024,Wednesday,Apple,5,124265.0,Priya Singh,60,Hyderabad,UPI,2,iPhone 14,2024-11-13,621325.0
+634,4,10,2024,Friday,Xiaomi,3,51641.0,Arjun Roy,36,Bengaluru,Credit Card,2,Mi 11,2024-10-04,154923.0
+635,13,5,2024,Monday,OnePlus,7,46741.0,Kavita Jain,21,Lucknow,Debit Card,3,OnePlus 9,2024-05-13,327187.0
+636,16,5,2025,Friday,Samsung,6,50823.0,Rahul Verma,30,Lucknow,Credit Card,2,Galaxy Note 20,2025-05-16,304938.0
+637,21,6,2024,Friday,Vivo,3,19381.0,Sneha Sharma,24,Mumbai,UPI,2,Vivo T1,2024-06-21,58143.0
+638,5,8,2024,Monday,Samsung,4,68498.0,Sneha Sharma,47,Pune,UPI,2,Galaxy A51,2024-08-05,273992.0
+639,2,8,2025,Saturday,Apple,1,106181.0,Nisha Rao,52,Lucknow,UPI,2,iPhone 12,2025-08-02,106181.0
+640,24,11,2025,Monday,Xiaomi,9,47681.0,Amit Yadav,54,Vadodara,Debit Card,3,Redmi Note 11,2025-11-24,429129.0
+641,5,5,2025,Monday,Samsung,7,77372.0,Amit Yadav,45,Coimbatore,Credit Card,3,Galaxy S21,2025-05-05,541604.0
+642,31,10,2025,Friday,Xiaomi,3,28414.0,Aarav Sharma,51,Lucknow,Credit Card,4,Redmi Note 10,2025-10-31,85242.0
+643,16,9,2025,Tuesday,Xiaomi,7,44043.0,Meera Nair,35,Pune,UPI,2,Redmi Note 10,2025-09-16,308301.0
+644,17,12,2024,Tuesday,Xiaomi,7,45901.0,Vikas Patel,44,Chennai,Debit Card,5,Redmi Note 11,2024-12-17,321307.0
+645,17,7,2025,Thursday,Samsung,6,34517.0,Nisha Rao,22,Mumbai,UPI,3,Galaxy Note 20,2025-07-17,207102.0
+646,28,8,2024,Wednesday,Samsung,1,79835.0,Arjun Roy,41,Coimbatore,Debit Card,4,Galaxy A51,2024-08-28,79835.0
+647,2,12,2024,Monday,Xiaomi,8,12434.0,Rahul Verma,41,Kolkata,Debit Card,1,Mi 11,2024-12-02,99472.0
+648,26,1,2025,Sunday,Xiaomi,9,54731.0,Aditya Joshi,19,Mumbai,Credit Card,1,Xiaomi 12,2025-01-26,492579.0
+649,3,12,2025,Wednesday,Vivo,9,34413.0,Riya Das,41,Lucknow,Debit Card,3,Vivo S1,2025-12-03,309717.0
+650,12,9,2025,Friday,OnePlus,9,23316.0,Manoj Siddiqui,49,Gorakhpur,UPI,2,OnePlus 9,2025-09-12,209844.0
+651,23,12,2024,Monday,Apple,9,97499.0,Rohit Kumar,33,Pune,Cash,3,iPhone 13,2024-12-23,877491.0
+652,22,4,2025,Tuesday,OnePlus,7,19948.0,Aditya Joshi,41,Chennai,UPI,1,OnePlus 9,2025-04-22,139636.0
+653,27,5,2024,Monday,Apple,1,106615.0,Sanjay Thakur,30,Jodhpur,Credit Card,3,iPhone 14,2024-05-27,106615.0
+654,11,8,2025,Monday,Apple,5,108938.0,Vikas Patel,29,Mumbai,UPI,4,iPhone 14,2025-08-11,544690.0
+655,8,2,2025,Saturday,Vivo,3,28880.0,Sneha Sharma,23,Mumbai,UPI,4,Vivo T1,2025-02-08,86640.0
+656,24,1,2025,Friday,Apple,2,113549.0,Aditya Joshi,32,Kolkata,UPI,2,iPhone 14,2025-01-24,227098.0
+657,14,7,2025,Monday,Apple,8,52830.0,Kavita Jain,52,Vadodara,UPI,2,iPhone 13,2025-07-14,422640.0
+658,7,4,2025,Monday,Apple,8,67074.0,Karan Rawat,58,Pune,Credit Card,3,iPhone 15,2025-04-07,536592.0
+659,22,2,2024,Thursday,Samsung,5,42235.0,Riya Das,45,Gorakhpur,Credit Card,3,Galaxy Note 20,2024-02-22,211175.0
+660,29,7,2024,Monday,Xiaomi,7,9995.0,Rohit Kumar,44,Bengaluru,UPI,4,Xiaomi 12,2024-07-29,69965.0
+661,9,5,2024,Thursday,Apple,2,80857.0,Sneha Sharma,44,Bengaluru,Debit Card,2,iPhone 14,2024-05-09,161714.0
+662,21,6,2025,Saturday,Vivo,2,17752.0,Sanjay Thakur,38,Delhi,Debit Card,4,Vivo S1,2025-06-21,35504.0
+663,26,1,2024,Friday,Xiaomi,8,26458.0,Pooja Mishra,36,Coimbatore,UPI,5,Xiaomi 12,2024-01-26,211664.0
+664,27,5,2024,Monday,Apple,5,79008.0,Anjali Gupta,44,Bengaluru,Credit Card,2,iPhone 15,2024-05-27,395040.0
+665,12,3,2025,Wednesday,Apple,5,115353.0,Simran Kaur,51,Jodhpur,Credit Card,5,iPhone 12,2025-03-12,576765.0
+666,22,5,2025,Thursday,OnePlus,5,33409.0,Aarav Sharma,35,Mumbai,Cash,2,OnePlus 9,2025-05-22,167045.0
+667,2,1,2025,Thursday,Xiaomi,2,50006.0,Sneha Sharma,42,Pune,UPI,2,Xiaomi 12,2025-01-02,100012.0
+668,21,9,2025,Sunday,Vivo,8,23057.0,Rohit Kumar,38,Hyderabad,Cash,4,Vivo T1,2025-09-21,184456.0
+669,2,11,2025,Sunday,Xiaomi,7,23407.0,Pooja Mishra,30,Mumbai,UPI,4,Xiaomi 12,2025-11-02,163849.0
+670,6,4,2024,Saturday,Apple,7,85201.0,Neha Mehta,30,Pune,UPI,3,iPhone 14,2024-04-06,596407.0
+671,27,11,2025,Thursday,Samsung,4,42495.0,Priya Singh,21,Kolkata,Cash,2,Galaxy A51,2025-11-27,169980.0
+672,25,3,2025,Tuesday,Xiaomi,6,20096.0,Neha Mehta,36,Mumbai,Credit Card,1,Mi 11,2025-03-25,120576.0
+673,10,4,2025,Thursday,Samsung,9,48696.0,Amit Yadav,48,Jodhpur,Debit Card,5,Galaxy S21,2025-04-10,438264.0
+674,10,3,2024,Sunday,Xiaomi,6,15134.0,Karan Rawat,47,Mumbai,UPI,5,Redmi Note 10,2024-03-10,90804.0
+675,30,3,2025,Sunday,Vivo,5,20614.0,Riya Das,60,Bengaluru,UPI,5,Vivo T1,2025-03-30,103070.0
+676,14,6,2025,Saturday,Xiaomi,3,34592.0,Kavita Jain,19,Mumbai,UPI,3,Redmi Note 11,2025-06-14,103776.0
+677,28,2,2025,Friday,Vivo,5,22642.0,Aditya Joshi,50,Lucknow,UPI,5,Vivo V23,2025-02-28,113210.0
+678,2,3,2024,Saturday,Samsung,4,72146.0,Anjali Gupta,52,Chennai,UPI,3,Galaxy S21,2024-03-02,288584.0
+679,17,1,2025,Friday,Apple,6,65537.0,Sanjay Thakur,36,Chennai,Credit Card,1,iPhone 15,2025-01-17,393222.0
+680,15,11,2025,Saturday,Apple,1,122582.0,Karan Rawat,30,Lucknow,Credit Card,1,iPhone 14,2025-11-15,122582.0
+681,12,6,2025,Thursday,Xiaomi,2,44882.0,Priya Singh,33,Pune,Cash,2,Redmi Note 10,2025-06-12,89764.0
+682,10,4,2024,Wednesday,Apple,8,122408.0,Amit Yadav,47,Delhi,Credit Card,2,iPhone 13,2024-04-10,979264.0
+683,2,12,2025,Tuesday,Apple,4,112051.0,Arjun Roy,55,Mumbai,UPI,5,iPhone 14,2025-12-02,448204.0
+684,1,12,2025,Monday,Apple,4,56368.0,Aditya Joshi,45,Delhi,Cash,2,iPhone 12,2025-12-01,225472.0
+685,3,5,2024,Friday,Apple,5,87117.0,Neha Mehta,40,Kolkata,UPI,4,iPhone 15,2024-05-03,435585.0
+686,8,8,2025,Friday,Xiaomi,4,15989.0,Priya Singh,46,Chennai,Debit Card,2,Redmi Note 11,2025-08-08,63956.0
+687,24,10,2024,Thursday,Samsung,7,71731.0,Priya Singh,21,Delhi,UPI,4,Galaxy A51,2024-10-24,502117.0
+688,9,3,2025,Sunday,OnePlus,3,51297.0,Rahul Verma,44,Gorakhpur,Credit Card,3,OnePlus Nord,2025-03-09,153891.0
+689,21,11,2024,Thursday,Apple,7,66076.0,Simran Kaur,19,Chennai,Debit Card,1,iPhone 13,2024-11-21,462532.0
+690,26,7,2025,Saturday,Vivo,2,39677.0,Karan Rawat,59,Kolkata,Credit Card,3,Vivo Y51,2025-07-26,79354.0
+691,29,12,2025,Monday,Samsung,4,20408.0,Pooja Mishra,56,Vadodara,Credit Card,1,Galaxy Note 20,2025-12-29,81632.0
+692,4,8,2025,Monday,Samsung,6,53162.0,Simran Kaur,39,Bengaluru,Cash,5,Galaxy S21,2025-08-04,318972.0
+693,11,11,2025,Tuesday,OnePlus,8,59100.0,Aditya Joshi,34,Bengaluru,UPI,4,OnePlus Nord,2025-11-11,472800.0
+694,22,11,2025,Saturday,OnePlus,3,21354.0,Nisha Rao,49,Lucknow,Cash,5,OnePlus Nord,2025-11-22,64062.0
+695,6,3,2024,Wednesday,OnePlus,6,52078.0,Rahul Verma,45,Hyderabad,Debit Card,5,OnePlus Nord,2024-03-06,312468.0
+696,4,7,2024,Thursday,Apple,1,110272.0,Riya Das,48,Pune,Debit Card,2,iPhone 12,2024-07-04,110272.0
+697,11,6,2025,Wednesday,Samsung,1,16929.0,Kavita Jain,40,Kolkata,Credit Card,4,Galaxy A51,2025-06-11,16929.0
+698,7,3,2025,Friday,Vivo,7,25904.0,Nisha Rao,28,Chennai,UPI,1,Vivo V23,2025-03-07,181328.0
+699,6,2,2024,Tuesday,Samsung,7,30874.0,Amit Yadav,21,Hyderabad,Cash,5,Galaxy S21,2024-02-06,216118.0
+700,10,3,2024,Sunday,Xiaomi,4,39158.0,Neha Mehta,30,Lucknow,Credit Card,4,Redmi Note 10,2024-03-10,156632.0
+701,15,1,2025,Wednesday,Vivo,6,12916.0,Kavita Jain,40,Chennai,UPI,4,Vivo S1,2025-01-15,77496.0
+702,26,3,2025,Wednesday,Vivo,4,39923.0,Aarav Sharma,36,Gorakhpur,UPI,5,Vivo S1,2025-03-26,159692.0
+703,2,5,2024,Thursday,Xiaomi,3,50053.0,Karan Rawat,39,Bengaluru,UPI,5,Mi 11,2024-05-02,150159.0
+704,5,5,2024,Sunday,Xiaomi,4,16740.0,Rahul Verma,29,Mumbai,Credit Card,5,Mi 11,2024-05-05,66960.0
+705,4,4,2024,Thursday,Apple,3,70861.0,Kavita Jain,58,Kolkata,UPI,1,iPhone 13,2024-04-04,212583.0
+706,16,2,2025,Sunday,Apple,8,92011.0,Aarav Sharma,33,Coimbatore,UPI,1,iPhone 12,2025-02-16,736088.0
+707,6,1,2024,Saturday,Vivo,4,32696.0,Aarav Sharma,54,Coimbatore,UPI,5,Vivo S1,2024-01-06,130784.0
+708,22,2,2025,Saturday,Vivo,3,23608.0,Amit Yadav,34,Mumbai,Debit Card,2,Vivo S1,2025-02-22,70824.0
+709,13,12,2024,Friday,Samsung,5,23409.0,Rohit Kumar,37,Hyderabad,UPI,3,Galaxy S21,2024-12-13,117045.0
+710,6,12,2024,Friday,Samsung,7,19603.0,Pooja Mishra,43,Pune,UPI,1,Galaxy S22,2024-12-06,137221.0
+711,11,5,2025,Sunday,Xiaomi,3,54989.0,Anjali Gupta,29,Gorakhpur,Credit Card,4,Redmi Note 11,2025-05-11,164967.0
+712,17,1,2025,Friday,Xiaomi,9,29402.0,Neha Mehta,27,Kolkata,UPI,5,Xiaomi 12,2025-01-17,264618.0
+713,15,6,2025,Sunday,Vivo,5,37794.0,Riya Das,34,Pune,Debit Card,5,Vivo S1,2025-06-15,188970.0
+714,12,7,2025,Saturday,Samsung,6,47213.0,Riya Das,52,Bengaluru,Debit Card,3,Galaxy S21,2025-07-12,283278.0
+715,3,11,2025,Monday,Samsung,9,79333.0,Sanjay Thakur,24,Chennai,Credit Card,4,Galaxy Note 20,2025-11-03,713997.0
+716,7,8,2025,Thursday,Vivo,4,11896.0,Pooja Mishra,36,Jodhpur,Credit Card,3,Vivo T1,2025-08-07,47584.0
+717,13,1,2025,Monday,Samsung,2,20323.0,Riya Das,46,Kolkata,UPI,3,Galaxy Note 20,2025-01-13,40646.0
+718,25,12,2024,Wednesday,Vivo,7,39678.0,Simran Kaur,48,Hyderabad,UPI,3,Vivo V23,2024-12-25,277746.0
+719,21,6,2024,Friday,Xiaomi,1,52533.0,Priya Singh,36,Coimbatore,UPI,5,Redmi Note 11,2024-06-21,52533.0
+720,14,3,2025,Friday,Apple,5,70177.0,Simran Kaur,21,Kolkata,UPI,2,iPhone 13,2025-03-14,350885.0
+721,11,4,2024,Thursday,Apple,9,73413.0,Kavita Jain,18,Kolkata,UPI,3,iPhone 13,2024-04-11,660717.0
+722,11,11,2025,Tuesday,Apple,4,81196.0,Amit Yadav,38,Gorakhpur,Credit Card,4,iPhone 14,2025-11-11,324784.0
+723,9,9,2025,Tuesday,OnePlus,7,41721.0,Priya Singh,52,Lucknow,UPI,3,OnePlus 10,2025-09-09,292047.0
+724,28,3,2024,Thursday,Vivo,5,15271.0,Amit Yadav,19,Chennai,UPI,1,Vivo S1,2024-03-28,76355.0
+725,28,7,2025,Monday,Apple,2,116870.0,Anjali Gupta,56,Bengaluru,Credit Card,2,iPhone 14,2025-07-28,233740.0
+726,26,3,2024,Tuesday,OnePlus,3,32438.0,Riya Das,47,Coimbatore,Credit Card,4,OnePlus 11,2024-03-26,97314.0
+727,11,6,2025,Wednesday,Vivo,5,32274.0,Kavita Jain,18,Pune,UPI,4,Vivo S1,2025-06-11,161370.0
+728,5,3,2024,Tuesday,Vivo,1,11216.0,Riya Das,32,Bengaluru,UPI,4,Vivo V23,2024-03-05,11216.0
+729,22,12,2024,Sunday,OnePlus,4,20208.0,Rahul Verma,27,Bengaluru,UPI,5,OnePlus 10,2024-12-22,80832.0
+730,25,4,2025,Friday,Apple,4,97299.0,Amit Yadav,58,Kolkata,UPI,4,iPhone 12,2025-04-25,389196.0
+731,16,6,2025,Monday,Apple,8,72121.0,Simran Kaur,41,Coimbatore,Debit Card,3,iPhone 12,2025-06-16,576968.0
+732,2,11,2024,Saturday,Vivo,2,30630.0,Amit Yadav,31,Delhi,Debit Card,2,Vivo V23,2024-11-02,61260.0
+733,4,11,2025,Tuesday,Apple,8,52521.0,Riya Das,29,Vadodara,Credit Card,2,iPhone 13,2025-11-04,420168.0
+734,20,7,2025,Sunday,Xiaomi,4,52643.0,Simran Kaur,42,Hyderabad,Credit Card,5,Xiaomi 12,2025-07-20,210572.0
+735,1,6,2024,Saturday,Apple,6,104881.0,Amit Yadav,18,Lucknow,Cash,3,iPhone 15,2024-06-01,629286.0
+736,5,5,2025,Monday,Apple,6,115102.0,Manoj Siddiqui,29,Coimbatore,Credit Card,4,iPhone 13,2025-05-05,690612.0
+737,18,6,2025,Wednesday,Apple,3,55917.0,Neha Mehta,25,Hyderabad,UPI,1,iPhone 13,2025-06-18,167751.0
+738,31,8,2024,Saturday,Samsung,9,35372.0,Rahul Verma,44,Delhi,UPI,1,Galaxy Note 20,2024-08-31,318348.0
+739,23,6,2025,Monday,Apple,3,74467.0,Neha Mehta,46,Kolkata,Credit Card,2,iPhone 15,2025-06-23,223401.0
+740,18,10,2025,Saturday,Apple,1,87974.0,Vikas Patel,38,Hyderabad,Credit Card,1,iPhone 15,2025-10-18,87974.0
+741,20,8,2025,Wednesday,OnePlus,7,34921.0,Aarav Sharma,24,Mumbai,UPI,4,OnePlus Nord,2025-08-20,244447.0
+742,11,7,2025,Friday,Samsung,6,16426.0,Kavita Jain,33,Jodhpur,UPI,4,Galaxy Note 20,2025-07-11,98556.0
+743,8,4,2025,Tuesday,Samsung,9,38928.0,Karan Rawat,54,Pune,UPI,3,Galaxy S21,2025-04-08,350352.0
+744,16,7,2024,Tuesday,Apple,5,65364.0,Aarav Sharma,26,Delhi,UPI,2,iPhone 14,2024-07-16,326820.0
+745,4,8,2025,Monday,Samsung,1,40172.0,Kavita Jain,25,Vadodara,Credit Card,3,Galaxy S22,2025-08-04,40172.0
+746,23,9,2024,Monday,Samsung,1,26378.0,Kavita Jain,22,Chennai,Cash,1,Galaxy A51,2024-09-23,26378.0
+747,24,1,2025,Friday,Vivo,4,17642.0,Aarav Sharma,53,Delhi,Credit Card,3,Vivo V23,2025-01-24,70568.0
+748,17,8,2024,Saturday,Apple,3,95156.0,Priya Singh,23,Delhi,UPI,1,iPhone 13,2024-08-17,285468.0
+749,16,8,2024,Friday,OnePlus,9,40125.0,Neha Mehta,43,Bengaluru,UPI,1,OnePlus Nord,2024-08-16,361125.0
+750,25,4,2024,Thursday,OnePlus,2,37687.0,Karan Rawat,60,Coimbatore,Debit Card,1,OnePlus 9,2024-04-25,75374.0
+751,3,12,2025,Wednesday,Apple,8,87712.0,Arjun Roy,45,Gorakhpur,Credit Card,1,iPhone 14,2025-12-03,701696.0
+752,18,4,2024,Thursday,Apple,2,106749.0,Vikas Patel,35,Gorakhpur,UPI,3,iPhone 15,2024-04-18,213498.0
+753,4,3,2024,Monday,Apple,2,75309.0,Manoj Siddiqui,26,Hyderabad,UPI,3,iPhone 12,2024-03-04,150618.0
+754,15,11,2025,Saturday,Vivo,3,28388.0,Aarav Sharma,18,Kolkata,Debit Card,4,Vivo S1,2025-11-15,85164.0
+755,9,2,2025,Sunday,Apple,2,122297.0,Simran Kaur,24,Kolkata,Cash,3,iPhone 13,2025-02-09,244594.0
+756,16,11,2024,Saturday,Xiaomi,4,32533.0,Sanjay Thakur,58,Gorakhpur,Debit Card,1,Mi 11,2024-11-16,130132.0
+757,23,6,2025,Monday,Xiaomi,3,50761.0,Karan Rawat,24,Kolkata,Credit Card,1,Redmi Note 10,2025-06-23,152283.0
+758,7,10,2024,Monday,Xiaomi,5,45303.0,Pooja Mishra,18,Pune,Credit Card,4,Xiaomi 12,2024-10-07,226515.0
+759,3,4,2024,Wednesday,Vivo,5,10937.0,Anjali Gupta,53,Gorakhpur,Credit Card,5,Vivo S1,2024-04-03,54685.0
+760,17,6,2025,Tuesday,OnePlus,1,42459.0,Meera Nair,35,Mumbai,UPI,2,OnePlus 10,2025-06-17,42459.0
+761,8,5,2024,Wednesday,Apple,2,100866.0,Aarav Sharma,33,Bengaluru,Cash,2,iPhone 15,2024-05-08,201732.0
+762,8,2,2025,Saturday,Samsung,2,84030.0,Anjali Gupta,48,Chennai,Credit Card,2,Galaxy S22,2025-02-08,168060.0
+763,24,11,2025,Monday,Samsung,2,45461.0,Rahul Verma,40,Lucknow,UPI,2,Galaxy Note 20,2025-11-24,90922.0
+764,15,11,2025,Saturday,OnePlus,1,23288.0,Kavita Jain,57,Jodhpur,Debit Card,2,OnePlus 9,2025-11-15,23288.0
+765,20,9,2024,Friday,Vivo,3,27546.0,Pooja Mishra,38,Jodhpur,UPI,3,Vivo S1,2024-09-20,82638.0
+766,24,7,2025,Thursday,Xiaomi,5,13948.0,Sanjay Thakur,48,Gorakhpur,UPI,4,Redmi Note 10,2025-07-24,69740.0
+767,23,3,2025,Sunday,Apple,3,105122.0,Simran Kaur,55,Gorakhpur,UPI,4,iPhone 14,2025-03-23,315366.0
+768,16,12,2024,Monday,OnePlus,3,46938.0,Riya Das,37,Hyderabad,Debit Card,5,OnePlus 9,2024-12-16,140814.0
+769,12,4,2024,Friday,Vivo,5,32873.0,Karan Rawat,30,Delhi,Debit Card,2,Vivo Y51,2024-04-12,164365.0
+770,2,10,2024,Wednesday,Vivo,5,37689.0,Rohit Kumar,59,Pune,Credit Card,3,Vivo T1,2024-10-02,188445.0
+771,21,4,2025,Monday,OnePlus,3,53850.0,Riya Das,27,Chennai,Debit Card,2,OnePlus 10,2025-04-21,161550.0
+772,22,12,2025,Monday,Samsung,2,56708.0,Simran Kaur,19,Pune,Debit Card,1,Galaxy Note 20,2025-12-22,113416.0
+773,4,1,2024,Thursday,Samsung,4,67084.0,Meera Nair,42,Chennai,Debit Card,2,Galaxy S21,2024-01-04,268336.0
+774,8,6,2025,Sunday,Vivo,1,36801.0,Karan Rawat,60,Jodhpur,Debit Card,2,Vivo V23,2025-06-08,36801.0
+775,10,9,2025,Wednesday,Apple,5,114525.0,Sanjay Thakur,21,Chennai,Credit Card,3,iPhone 14,2025-09-10,572625.0
+776,26,11,2025,Wednesday,Samsung,9,14659.0,Sanjay Thakur,54,Delhi,Cash,1,Galaxy A51,2025-11-26,131931.0
+777,5,11,2024,Tuesday,Apple,4,89495.0,Karan Rawat,53,Lucknow,Credit Card,4,iPhone 12,2024-11-05,357980.0
+778,27,3,2024,Wednesday,Apple,1,62301.0,Vikas Patel,57,Kolkata,Cash,5,iPhone 14,2024-03-27,62301.0
+779,17,7,2024,Wednesday,OnePlus,7,67040.0,Rahul Verma,36,Delhi,UPI,5,OnePlus 9,2024-07-17,469280.0
+780,13,9,2025,Saturday,Vivo,2,30397.0,Anjali Gupta,28,Chennai,Cash,1,Vivo T1,2025-09-13,60794.0
+781,3,10,2025,Friday,Samsung,2,42676.0,Kavita Jain,40,Chennai,Debit Card,1,Galaxy S21,2025-10-03,85352.0
+782,10,4,2025,Thursday,Samsung,2,25731.0,Rahul Verma,24,Gorakhpur,UPI,5,Galaxy A51,2025-04-10,51462.0
+783,30,3,2024,Saturday,Samsung,8,36749.0,Neha Mehta,54,Delhi,Debit Card,5,Galaxy Note 20,2024-03-30,293992.0
+784,30,3,2024,Saturday,Vivo,9,32225.0,Simran Kaur,46,Lucknow,UPI,3,Vivo V23,2024-03-30,290025.0
+785,15,12,2024,Sunday,OnePlus,6,29648.0,Rohit Kumar,38,Jodhpur,UPI,2,OnePlus Nord,2024-12-15,177888.0
+786,6,3,2025,Thursday,OnePlus,6,23334.0,Meera Nair,40,Chennai,UPI,3,OnePlus 10,2025-03-06,140004.0
+787,24,1,2024,Wednesday,Samsung,6,76826.0,Manoj Siddiqui,48,Gorakhpur,Cash,3,Galaxy S21,2024-01-24,460956.0
+788,16,5,2025,Friday,Samsung,6,67788.0,Aarav Sharma,40,Coimbatore,Credit Card,5,Galaxy S22,2025-05-16,406728.0
+789,2,2,2025,Sunday,Samsung,5,26585.0,Rohit Kumar,54,Mumbai,UPI,3,Galaxy A51,2025-02-02,132925.0
+790,9,1,2024,Tuesday,Vivo,9,18646.0,Arjun Roy,57,Vadodara,Credit Card,1,Vivo S1,2024-01-09,167814.0
+791,10,3,2024,Sunday,Vivo,7,41079.0,Kavita Jain,58,Chennai,UPI,4,Vivo Y51,2024-03-10,287553.0
+792,28,11,2024,Thursday,Vivo,1,32370.0,Sanjay Thakur,44,Hyderabad,Credit Card,4,Vivo Y51,2024-11-28,32370.0
+793,12,6,2025,Thursday,Vivo,4,29147.0,Kavita Jain,49,Coimbatore,Debit Card,2,Vivo V23,2025-06-12,116588.0
+794,26,8,2025,Tuesday,Samsung,9,34457.0,Sneha Sharma,31,Gorakhpur,Cash,1,Galaxy A51,2025-08-26,310113.0
+795,11,11,2024,Monday,Samsung,4,33836.0,Arjun Roy,19,Hyderabad,Cash,1,Galaxy S22,2024-11-11,135344.0
+796,3,8,2024,Saturday,Samsung,2,14885.0,Rahul Verma,35,Lucknow,Credit Card,5,Galaxy S22,2024-08-03,29770.0
+797,8,12,2025,Monday,Apple,8,103279.0,Sneha Sharma,55,Vadodara,Debit Card,3,iPhone 12,2025-12-08,826232.0
+798,1,12,2024,Sunday,Apple,6,48454.0,Simran Kaur,23,Delhi,UPI,3,iPhone 14,2024-12-01,290724.0
+799,18,8,2024,Sunday,Xiaomi,6,8228.0,Pooja Mishra,41,Pune,UPI,5,Xiaomi 12,2024-08-18,49368.0
+800,19,11,2024,Tuesday,Samsung,4,65253.0,Manoj Siddiqui,26,Lucknow,UPI,1,Galaxy Note 20,2024-11-19,261012.0
+801,9,1,2024,Tuesday,Apple,2,120910.0,Kavita Jain,36,Kolkata,Credit Card,2,iPhone 15,2024-01-09,241820.0
+802,8,8,2024,Thursday,Vivo,4,33965.0,Sneha Sharma,24,Lucknow,Credit Card,5,Vivo S1,2024-08-08,135860.0
+803,11,1,2025,Saturday,Xiaomi,4,30167.0,Karan Rawat,49,Lucknow,Cash,3,Redmi Note 10,2025-01-11,120668.0
+804,2,11,2025,Sunday,Samsung,9,47481.0,Aditya Joshi,52,Kolkata,UPI,1,Galaxy A51,2025-11-02,427329.0
+805,23,6,2025,Monday,Xiaomi,3,28498.0,Vikas Patel,50,Chennai,UPI,4,Xiaomi 12,2025-06-23,85494.0
+806,25,7,2025,Friday,OnePlus,2,36505.0,Karan Rawat,48,Mumbai,Credit Card,1,OnePlus 9,2025-07-25,73010.0
+807,2,2,2025,Sunday,Vivo,4,26217.0,Pooja Mishra,28,Coimbatore,Debit Card,4,Vivo T1,2025-02-02,104868.0
+808,21,3,2024,Thursday,Xiaomi,9,28264.0,Sanjay Thakur,40,Jodhpur,UPI,4,Redmi Note 11,2024-03-21,254376.0
+809,12,10,2024,Saturday,Apple,5,92854.0,Aarav Sharma,22,Lucknow,UPI,5,iPhone 13,2024-10-12,464270.0
+810,29,12,2025,Monday,OnePlus,4,69193.0,Kavita Jain,34,Hyderabad,UPI,3,OnePlus 10,2025-12-29,276772.0
+811,2,2,2024,Friday,Samsung,7,84636.0,Aditya Joshi,39,Pune,Credit Card,2,Galaxy S22,2024-02-02,592452.0
+812,4,10,2025,Saturday,OnePlus,6,22488.0,Aditya Joshi,46,Coimbatore,UPI,5,OnePlus 11,2025-10-04,134928.0
+813,15,5,2025,Thursday,Vivo,3,21694.0,Vikas Patel,22,Chennai,UPI,3,Vivo S1,2025-05-15,65082.0
+814,26,7,2024,Friday,Apple,9,59456.0,Karan Rawat,52,Bengaluru,Credit Card,4,iPhone 12,2024-07-26,535104.0
+815,22,7,2025,Tuesday,Apple,6,73169.0,Neha Mehta,37,Hyderabad,UPI,1,iPhone 15,2025-07-22,439014.0
+816,3,9,2025,Wednesday,Xiaomi,1,21511.0,Anjali Gupta,55,Vadodara,Credit Card,4,Redmi Note 10,2025-09-03,21511.0
+817,1,2,2024,Thursday,Vivo,4,14759.0,Kavita Jain,40,Vadodara,UPI,3,Vivo S1,2024-02-01,59036.0
+818,18,3,2024,Monday,Apple,9,106126.0,Karan Rawat,41,Pune,Debit Card,2,iPhone 12,2024-03-18,955134.0
+819,1,5,2025,Thursday,Xiaomi,4,31326.0,Arjun Roy,47,Lucknow,Credit Card,4,Xiaomi 12,2025-05-01,125304.0
+820,31,12,2025,Wednesday,Xiaomi,6,51205.0,Rahul Verma,53,Delhi,UPI,1,Redmi Note 11,2025-12-31,307230.0
+821,18,1,2024,Thursday,Vivo,6,10075.0,Nisha Rao,24,Hyderabad,UPI,4,Vivo T1,2024-01-18,60450.0
+822,1,5,2025,Thursday,Vivo,7,11210.0,Simran Kaur,39,Vadodara,Credit Card,5,Vivo T1,2025-05-01,78470.0
+823,9,4,2024,Tuesday,Apple,8,77262.0,Meera Nair,19,Coimbatore,Debit Card,3,iPhone 12,2024-04-09,618096.0
+824,20,4,2025,Sunday,Xiaomi,2,11773.0,Rahul Verma,38,Mumbai,UPI,1,Redmi Note 11,2025-04-20,23546.0
+825,31,3,2025,Monday,Samsung,5,31179.0,Karan Rawat,52,Kolkata,UPI,3,Galaxy S21,2025-03-31,155895.0
+826,7,3,2024,Thursday,OnePlus,5,74204.0,Karan Rawat,55,Kolkata,UPI,3,OnePlus Nord,2024-03-07,371020.0
+827,12,5,2025,Monday,Samsung,2,27254.0,Karan Rawat,30,Gorakhpur,Credit Card,3,Galaxy S21,2025-05-12,54508.0
+828,17,10,2025,Friday,Vivo,7,15538.0,Sneha Sharma,34,Delhi,Debit Card,2,Vivo Y51,2025-10-17,108766.0
+829,23,9,2025,Tuesday,Samsung,2,53876.0,Pooja Mishra,41,Coimbatore,Credit Card,4,Galaxy A51,2025-09-23,107752.0
+830,22,1,2024,Monday,Apple,5,84840.0,Anjali Gupta,35,Jodhpur,UPI,2,iPhone 13,2024-01-22,424200.0
+831,28,6,2024,Friday,Xiaomi,3,35281.0,Manoj Siddiqui,25,Bengaluru,Cash,3,Xiaomi 12,2024-06-28,105843.0
+832,25,6,2024,Tuesday,Vivo,2,21432.0,Rohit Kumar,31,Lucknow,Cash,3,Vivo Y51,2024-06-25,42864.0
+833,27,11,2024,Wednesday,Vivo,8,36283.0,Vikas Patel,35,Bengaluru,UPI,4,Vivo S1,2024-11-27,290264.0
+834,14,4,2024,Sunday,OnePlus,3,25899.0,Manoj Siddiqui,40,Chennai,UPI,4,OnePlus Nord,2024-04-14,77697.0
+835,16,9,2025,Tuesday,OnePlus,3,42418.0,Sneha Sharma,57,Bengaluru,UPI,5,OnePlus 10,2025-09-16,127254.0
+836,21,7,2025,Monday,Xiaomi,8,40419.0,Nisha Rao,41,Mumbai,Cash,4,Redmi Note 10,2025-07-21,323352.0
+837,13,8,2025,Wednesday,Apple,8,114459.0,Arjun Roy,34,Jodhpur,Cash,4,iPhone 12,2025-08-13,915672.0
+838,24,5,2024,Friday,Vivo,1,21196.0,Sneha Sharma,46,Mumbai,Cash,5,Vivo T1,2024-05-24,21196.0
+839,11,1,2024,Thursday,OnePlus,3,50362.0,Sneha Sharma,51,Kolkata,Debit Card,2,OnePlus 10,2024-01-11,151086.0
+840,27,10,2025,Monday,Samsung,7,17047.0,Kavita Jain,36,Chennai,UPI,2,Galaxy S22,2025-10-27,119329.0
+841,30,7,2024,Tuesday,Apple,8,58625.0,Anjali Gupta,39,Jodhpur,UPI,3,iPhone 13,2024-07-30,469000.0
+842,24,4,2025,Thursday,Xiaomi,9,11249.0,Kavita Jain,27,Jodhpur,UPI,3,Redmi Note 11,2025-04-24,101241.0
+843,26,10,2025,Sunday,Vivo,5,33020.0,Pooja Mishra,55,Coimbatore,Debit Card,4,Vivo V23,2025-10-26,165100.0
+844,27,1,2024,Saturday,Vivo,1,18506.0,Amit Yadav,55,Gorakhpur,Credit Card,1,Vivo T1,2024-01-27,18506.0
+845,5,1,2024,Friday,OnePlus,8,59254.0,Anjali Gupta,25,Chennai,UPI,1,OnePlus 9,2024-01-05,474032.0
+846,4,1,2024,Thursday,Vivo,2,11191.0,Simran Kaur,32,Coimbatore,UPI,4,Vivo Y51,2024-01-04,22382.0
+847,24,4,2024,Wednesday,Samsung,2,74966.0,Rahul Verma,29,Gorakhpur,Cash,5,Galaxy Note 20,2024-04-24,149932.0
+848,7,2,2024,Wednesday,Samsung,7,72994.0,Vikas Patel,57,Gorakhpur,Cash,2,Galaxy S22,2024-02-07,510958.0
+849,22,8,2025,Friday,Samsung,6,18491.0,Amit Yadav,20,Vadodara,Cash,2,Galaxy A51,2025-08-22,110946.0
+850,18,3,2025,Tuesday,Apple,1,46900.0,Priya Singh,26,Coimbatore,UPI,3,iPhone 13,2025-03-18,46900.0
+851,17,12,2025,Wednesday,Xiaomi,2,10645.0,Neha Mehta,31,Jodhpur,Debit Card,3,Xiaomi 12,2025-12-17,21290.0
+852,8,8,2025,Friday,Xiaomi,6,48121.0,Karan Rawat,42,Vadodara,Cash,1,Redmi Note 11,2025-08-08,288726.0
+853,5,12,2025,Friday,Samsung,3,29133.0,Simran Kaur,28,Chennai,Cash,3,Galaxy S22,2025-12-05,87399.0
+854,23,6,2024,Sunday,Samsung,7,52024.0,Sneha Sharma,41,Gorakhpur,Cash,5,Galaxy S21,2024-06-23,364168.0
+855,29,7,2024,Monday,OnePlus,4,42296.0,Kavita Jain,50,Chennai,Debit Card,4,OnePlus 11,2024-07-29,169184.0
+856,12,9,2025,Friday,Apple,6,108642.0,Kavita Jain,53,Delhi,Debit Card,5,iPhone 13,2025-09-12,651852.0
+857,28,6,2024,Friday,Vivo,5,25134.0,Simran Kaur,22,Delhi,Credit Card,4,Vivo T1,2024-06-28,125670.0
+858,11,2,2024,Sunday,Vivo,4,25522.0,Sanjay Thakur,23,Gorakhpur,Credit Card,5,Vivo Y51,2024-02-11,102088.0
+859,4,5,2025,Sunday,Xiaomi,4,54488.0,Vikas Patel,22,Jodhpur,UPI,2,Xiaomi 12,2025-05-04,217952.0
+860,8,8,2025,Friday,Apple,7,57010.0,Aditya Joshi,57,Mumbai,Debit Card,1,iPhone 13,2025-08-08,399070.0
+861,8,12,2025,Monday,Xiaomi,5,47043.0,Arjun Roy,46,Bengaluru,Credit Card,1,Redmi Note 11,2025-12-08,235215.0
+862,9,11,2025,Sunday,Samsung,6,15777.0,Riya Das,40,Jodhpur,UPI,5,Galaxy Note 20,2025-11-09,94662.0
+863,28,3,2024,Thursday,Vivo,6,24762.0,Priya Singh,52,Lucknow,UPI,4,Vivo S1,2024-03-28,148572.0
+864,18,7,2025,Friday,Apple,2,115907.0,Riya Das,43,Pune,Debit Card,2,iPhone 12,2025-07-18,231814.0
+865,10,9,2025,Wednesday,Vivo,9,30952.0,Sanjay Thakur,28,Lucknow,Debit Card,5,Vivo Y51,2025-09-10,278568.0
+866,25,5,2025,Sunday,Vivo,6,31612.0,Meera Nair,39,Lucknow,Debit Card,2,Vivo T1,2025-05-25,189672.0
+867,22,8,2025,Friday,Apple,7,66065.0,Vikas Patel,48,Delhi,Credit Card,3,iPhone 15,2025-08-22,462455.0
+868,4,9,2025,Thursday,Apple,8,78486.0,Rohit Kumar,19,Vadodara,Cash,2,iPhone 15,2025-09-04,627888.0
+869,22,11,2024,Friday,Apple,9,74326.0,Arjun Roy,44,Kolkata,Debit Card,1,iPhone 12,2024-11-22,668934.0
+870,30,1,2024,Tuesday,Samsung,7,50065.0,Sneha Sharma,39,Chennai,UPI,2,Galaxy S21,2024-01-30,350455.0
+871,29,11,2024,Friday,Apple,8,81978.0,Priya Singh,20,Mumbai,UPI,2,iPhone 13,2024-11-29,655824.0
+872,27,5,2024,Monday,OnePlus,5,36633.0,Riya Das,29,Chennai,Debit Card,3,OnePlus Nord,2024-05-27,183165.0
+873,24,3,2024,Sunday,Samsung,7,34300.0,Meera Nair,37,Lucknow,UPI,1,Galaxy S22,2024-03-24,240100.0
+874,1,4,2024,Monday,Xiaomi,3,19790.0,Amit Yadav,32,Lucknow,Credit Card,2,Xiaomi 12,2024-04-01,59370.0
+875,24,5,2025,Saturday,OnePlus,7,38808.0,Vikas Patel,30,Vadodara,Cash,3,OnePlus 11,2025-05-24,271656.0
+876,3,1,2025,Friday,Apple,1,56995.0,Amit Yadav,45,Gorakhpur,Cash,2,iPhone 12,2025-01-03,56995.0
+877,29,1,2025,Wednesday,Vivo,9,37780.0,Vikas Patel,35,Jodhpur,UPI,4,Vivo T1,2025-01-29,340020.0
+878,28,6,2025,Saturday,OnePlus,3,52321.0,Aarav Sharma,39,Jodhpur,Cash,4,OnePlus 9,2025-06-28,156963.0
+879,4,2,2025,Tuesday,Vivo,6,13415.0,Riya Das,52,Vadodara,UPI,5,Vivo V23,2025-02-04,80490.0
+880,5,4,2025,Saturday,Samsung,1,62652.0,Riya Das,22,Jodhpur,Debit Card,5,Galaxy S21,2025-04-05,62652.0
+881,3,3,2024,Sunday,Samsung,2,73880.0,Amit Yadav,33,Hyderabad,UPI,2,Galaxy Note 20,2024-03-03,147760.0
+882,14,9,2025,Sunday,Apple,9,64003.0,Anjali Gupta,21,Mumbai,Cash,4,iPhone 12,2025-09-14,576027.0
+883,24,11,2024,Sunday,Vivo,8,13969.0,Nisha Rao,57,Jodhpur,Cash,4,Vivo S1,2024-11-24,111752.0
+884,23,4,2024,Tuesday,OnePlus,3,18491.0,Priya Singh,25,Jodhpur,UPI,3,OnePlus 10,2024-04-23,55473.0
+885,17,8,2025,Sunday,OnePlus,2,20693.0,Aarav Sharma,53,Delhi,UPI,4,OnePlus 9,2025-08-17,41386.0
+886,21,6,2025,Saturday,Apple,8,105980.0,Aarav Sharma,26,Pune,Cash,1,iPhone 13,2025-06-21,847840.0
+887,8,2,2024,Thursday,Xiaomi,9,54398.0,Kavita Jain,31,Kolkata,UPI,2,Redmi Note 10,2024-02-08,489582.0
+888,21,5,2024,Tuesday,Samsung,2,15276.0,Neha Mehta,44,Pune,UPI,5,Galaxy S21,2024-05-21,30552.0
+889,12,1,2024,Friday,OnePlus,6,60640.0,Rahul Verma,53,Chennai,Credit Card,5,OnePlus Nord,2024-01-12,363840.0
+890,16,7,2024,Tuesday,Apple,3,50749.0,Kavita Jain,25,Delhi,Debit Card,1,iPhone 12,2024-07-16,152247.0
+891,14,3,2024,Thursday,OnePlus,7,51752.0,Rahul Verma,27,Pune,Credit Card,3,OnePlus 11,2024-03-14,362264.0
+892,2,6,2025,Monday,Xiaomi,4,43536.0,Amit Yadav,55,Hyderabad,Credit Card,2,Mi 11,2025-06-02,174144.0
+893,16,1,2025,Thursday,Apple,2,73736.0,Aarav Sharma,31,Kolkata,Debit Card,1,iPhone 15,2025-01-16,147472.0
+894,17,12,2025,Wednesday,Apple,3,45874.0,Simran Kaur,27,Vadodara,Credit Card,1,iPhone 14,2025-12-17,137622.0
+895,1,7,2025,Tuesday,Xiaomi,5,35974.0,Simran Kaur,49,Hyderabad,Credit Card,3,Mi 11,2025-07-01,179870.0
+896,23,3,2025,Sunday,Apple,8,124300.0,Nisha Rao,21,Hyderabad,Credit Card,4,iPhone 12,2025-03-23,994400.0
+897,7,1,2025,Tuesday,Vivo,1,17501.0,Anjali Gupta,55,Jodhpur,UPI,3,Vivo T1,2025-01-07,17501.0
+898,9,2,2024,Friday,OnePlus,9,28801.0,Amit Yadav,55,Chennai,UPI,2,OnePlus Nord,2024-02-09,259209.0
+899,21,2,2024,Wednesday,Vivo,6,13089.0,Sanjay Thakur,54,Kolkata,Cash,4,Vivo V23,2024-02-21,78534.0
+900,26,3,2025,Wednesday,Samsung,8,52534.0,Aditya Joshi,30,Mumbai,UPI,4,Galaxy S21,2025-03-26,420272.0
+901,4,1,2024,Thursday,Samsung,9,55541.0,Aarav Sharma,22,Delhi,Cash,5,Galaxy S22,2024-01-04,499869.0
+902,31,1,2024,Wednesday,Apple,2,108382.0,Simran Kaur,36,Pune,UPI,2,iPhone 12,2024-01-31,216764.0
+903,9,6,2024,Sunday,OnePlus,1,60925.0,Aditya Joshi,32,Chennai,Credit Card,2,OnePlus 10,2024-06-09,60925.0
+904,8,10,2025,Wednesday,Samsung,7,77156.0,Riya Das,59,Bengaluru,UPI,3,Galaxy S21,2025-10-08,540092.0
+905,1,12,2024,Sunday,Apple,2,109462.0,Manoj Siddiqui,45,Coimbatore,Credit Card,3,iPhone 13,2024-12-01,218924.0
+906,2,6,2025,Monday,Samsung,2,30050.0,Aarav Sharma,58,Coimbatore,Cash,3,Galaxy A51,2025-06-02,60100.0
+907,27,10,2024,Sunday,OnePlus,5,49685.0,Aarav Sharma,50,Pune,UPI,5,OnePlus 10,2024-10-27,248425.0
+908,6,5,2024,Monday,Apple,9,68793.0,Aarav Sharma,48,Coimbatore,UPI,1,iPhone 14,2024-05-06,619137.0
+909,28,9,2024,Saturday,OnePlus,8,36798.0,Priya Singh,22,Jodhpur,UPI,3,OnePlus 11,2024-09-28,294384.0
+910,8,3,2024,Friday,Xiaomi,5,51802.0,Meera Nair,20,Chennai,Debit Card,3,Redmi Note 11,2024-03-08,259010.0
+911,17,7,2025,Thursday,Xiaomi,2,40049.0,Manoj Siddiqui,19,Gorakhpur,UPI,2,Redmi Note 11,2025-07-17,80098.0
+912,14,5,2024,Tuesday,OnePlus,4,73552.0,Nisha Rao,43,Vadodara,Cash,4,OnePlus 11,2024-05-14,294208.0
+913,2,10,2024,Wednesday,Xiaomi,7,27595.0,Anjali Gupta,26,Kolkata,UPI,5,Mi 11,2024-10-02,193165.0
+914,17,12,2025,Wednesday,OnePlus,2,48634.0,Sanjay Thakur,60,Delhi,UPI,3,OnePlus 9,2025-12-17,97268.0
+915,8,3,2025,Saturday,Apple,5,83969.0,Priya Singh,23,Kolkata,Cash,1,iPhone 15,2025-03-08,419845.0
+916,1,12,2024,Sunday,Xiaomi,1,13042.0,Sanjay Thakur,58,Coimbatore,Credit Card,1,Mi 11,2024-12-01,13042.0
+917,31,1,2025,Friday,Vivo,3,16811.0,Aarav Sharma,46,Jodhpur,UPI,3,Vivo S1,2025-01-31,50433.0
+918,27,7,2025,Sunday,Vivo,3,26412.0,Aarav Sharma,22,Mumbai,Debit Card,4,Vivo T1,2025-07-27,79236.0
+919,5,7,2024,Friday,OnePlus,7,21840.0,Sneha Sharma,20,Kolkata,UPI,2,OnePlus 9,2024-07-05,152880.0
+920,10,4,2025,Thursday,OnePlus,9,71094.0,Nisha Rao,35,Lucknow,UPI,2,OnePlus 11,2025-04-10,639846.0
+921,29,9,2025,Monday,Xiaomi,2,13820.0,Anjali Gupta,32,Kolkata,Credit Card,5,Xiaomi 12,2025-09-29,27640.0
+922,22,2,2025,Saturday,Vivo,8,15533.0,Pooja Mishra,31,Hyderabad,Credit Card,1,Vivo Y51,2025-02-22,124264.0
+923,22,11,2024,Friday,Samsung,6,67869.0,Pooja Mishra,40,Coimbatore,Cash,1,Galaxy Note 20,2024-11-22,407214.0
+924,16,4,2024,Tuesday,Samsung,9,19076.0,Nisha Rao,23,Vadodara,UPI,1,Galaxy Note 20,2024-04-16,171684.0
+925,30,6,2024,Sunday,Samsung,9,77721.0,Amit Yadav,23,Vadodara,Debit Card,5,Galaxy A51,2024-06-30,699489.0
+926,22,11,2025,Saturday,Samsung,1,64976.0,Aarav Sharma,47,Jodhpur,Credit Card,3,Galaxy Note 20,2025-11-22,64976.0
+927,30,1,2025,Thursday,Apple,7,50489.0,Neha Mehta,60,Gorakhpur,Debit Card,1,iPhone 12,2025-01-30,353423.0
+928,8,8,2024,Thursday,Apple,6,100348.0,Anjali Gupta,29,Bengaluru,Debit Card,2,iPhone 12,2024-08-08,602088.0
+929,1,11,2024,Friday,Xiaomi,2,37687.0,Arjun Roy,58,Coimbatore,Debit Card,5,Xiaomi 12,2024-11-01,75374.0
+930,26,2,2025,Wednesday,Samsung,3,67287.0,Nisha Rao,32,Gorakhpur,Credit Card,4,Galaxy S21,2025-02-26,201861.0
+931,27,1,2025,Monday,OnePlus,9,65208.0,Sneha Sharma,32,Pune,UPI,2,OnePlus 9,2025-01-27,586872.0
+932,26,5,2025,Monday,Vivo,5,32706.0,Nisha Rao,21,Delhi,Credit Card,2,Vivo T1,2025-05-26,163530.0
+933,7,7,2024,Sunday,Apple,4,91894.0,Sneha Sharma,36,Coimbatore,Cash,1,iPhone 15,2024-07-07,367576.0
+934,19,4,2025,Saturday,Apple,3,70797.0,Manoj Siddiqui,39,Delhi,Credit Card,4,iPhone 13,2025-04-19,212391.0
+935,19,11,2024,Tuesday,Apple,8,100782.0,Neha Mehta,46,Vadodara,Cash,1,iPhone 15,2024-11-19,806256.0
+936,18,11,2025,Tuesday,OnePlus,3,72548.0,Amit Yadav,24,Coimbatore,UPI,2,OnePlus 9,2025-11-18,217644.0
+937,25,4,2024,Thursday,Apple,2,92002.0,Pooja Mishra,26,Bengaluru,Debit Card,2,iPhone 12,2024-04-25,184004.0
+938,18,4,2024,Thursday,Vivo,6,30924.0,Amit Yadav,36,Bengaluru,UPI,4,Vivo Y51,2024-04-18,185544.0
+939,3,12,2024,Tuesday,OnePlus,9,42916.0,Nisha Rao,20,Pune,Debit Card,4,OnePlus Nord,2024-12-03,386244.0
+940,6,1,2025,Monday,OnePlus,2,61099.0,Meera Nair,24,Gorakhpur,UPI,4,OnePlus 10,2025-01-06,122198.0
+941,20,5,2025,Tuesday,Samsung,3,84830.0,Aditya Joshi,45,Delhi,UPI,2,Galaxy S21,2025-05-20,254490.0
+942,22,10,2024,Tuesday,Apple,5,57831.0,Vikas Patel,59,Pune,Debit Card,2,iPhone 13,2024-10-22,289155.0
+943,29,10,2025,Wednesday,Apple,2,61192.0,Karan Rawat,42,Bengaluru,Debit Card,2,iPhone 12,2025-10-29,122384.0
+944,12,12,2024,Thursday,Apple,6,88155.0,Vikas Patel,24,Jodhpur,Cash,1,iPhone 14,2024-12-12,528930.0
+945,4,4,2024,Thursday,Apple,3,83510.0,Nisha Rao,60,Mumbai,Debit Card,4,iPhone 13,2024-04-04,250530.0
+946,28,3,2024,Thursday,Vivo,2,27862.0,Riya Das,40,Coimbatore,UPI,3,Vivo T1,2024-03-28,55724.0
+947,12,12,2025,Friday,OnePlus,3,20797.0,Pooja Mishra,48,Mumbai,Debit Card,3,OnePlus 9,2025-12-12,62391.0
+948,8,4,2024,Monday,Vivo,9,22341.0,Vikas Patel,26,Mumbai,UPI,5,Vivo S1,2024-04-08,201069.0
+949,23,11,2025,Sunday,Vivo,9,28238.0,Neha Mehta,42,Bengaluru,Credit Card,1,Vivo T1,2025-11-23,254142.0
+950,22,7,2024,Monday,Apple,5,91815.0,Riya Das,21,Hyderabad,Credit Card,5,iPhone 15,2024-07-22,459075.0
+951,9,3,2024,Saturday,Xiaomi,4,38895.0,Simran Kaur,44,Delhi,UPI,4,Mi 11,2024-03-09,155580.0
+952,10,8,2024,Saturday,Vivo,8,32767.0,Vikas Patel,26,Coimbatore,Credit Card,2,Vivo V23,2024-08-10,262136.0
+953,25,3,2025,Tuesday,OnePlus,2,54568.0,Aditya Joshi,57,Vadodara,Cash,4,OnePlus 9,2025-03-25,109136.0
+954,8,11,2024,Friday,OnePlus,6,63044.0,Aditya Joshi,20,Chennai,UPI,4,OnePlus Nord,2024-11-08,378264.0
+955,28,7,2025,Monday,Samsung,7,57608.0,Vikas Patel,46,Pune,Debit Card,2,Galaxy Note 20,2025-07-28,403256.0
+956,22,3,2025,Saturday,Apple,7,88001.0,Sanjay Thakur,23,Gorakhpur,Credit Card,2,iPhone 15,2025-03-22,616007.0
+957,19,10,2024,Saturday,Samsung,2,56252.0,Priya Singh,47,Coimbatore,UPI,5,Galaxy A51,2024-10-19,112504.0
+958,8,4,2025,Tuesday,Samsung,7,19387.0,Sanjay Thakur,39,Lucknow,Credit Card,1,Galaxy Note 20,2025-04-08,135709.0
+959,11,12,2025,Thursday,OnePlus,6,33570.0,Anjali Gupta,59,Hyderabad,UPI,1,OnePlus 9,2025-12-11,201420.0
+960,28,10,2024,Monday,Samsung,8,50500.0,Riya Das,46,Bengaluru,UPI,4,Galaxy Note 20,2024-10-28,404000.0
+961,22,4,2024,Monday,Xiaomi,2,49031.0,Anjali Gupta,33,Hyderabad,Cash,5,Xiaomi 12,2024-04-22,98062.0
+962,25,10,2024,Friday,Vivo,6,31409.0,Vikas Patel,21,Hyderabad,UPI,3,Vivo V23,2024-10-25,188454.0
+963,6,9,2025,Saturday,Apple,8,52232.0,Amit Yadav,43,Pune,UPI,1,iPhone 13,2025-09-06,417856.0
+964,8,6,2024,Saturday,Samsung,3,55236.0,Arjun Roy,36,Coimbatore,Cash,3,Galaxy S21,2024-06-08,165708.0
+965,24,11,2025,Monday,Vivo,7,16317.0,Sneha Sharma,20,Pune,UPI,2,Vivo Y51,2025-11-24,114219.0
+966,6,3,2025,Thursday,Xiaomi,1,42499.0,Aditya Joshi,42,Lucknow,Debit Card,5,Redmi Note 10,2025-03-06,42499.0
+967,15,3,2025,Saturday,Samsung,7,72404.0,Sanjay Thakur,27,Kolkata,Cash,4,Galaxy Note 20,2025-03-15,506828.0
+968,19,8,2024,Monday,Samsung,6,55322.0,Riya Das,28,Gorakhpur,UPI,2,Galaxy S21,2024-08-19,331932.0
+969,3,11,2025,Monday,Xiaomi,2,35794.0,Karan Rawat,18,Vadodara,Credit Card,4,Xiaomi 12,2025-11-03,71588.0
+970,27,1,2024,Saturday,Apple,1,72087.0,Simran Kaur,33,Pune,UPI,4,iPhone 13,2024-01-27,72087.0
+971,6,8,2024,Tuesday,OnePlus,7,43436.0,Priya Singh,27,Coimbatore,Credit Card,4,OnePlus 10,2024-08-06,304052.0
+972,1,11,2024,Friday,Apple,3,114129.0,Arjun Roy,21,Jodhpur,UPI,2,iPhone 15,2024-11-01,342387.0
+973,14,12,2024,Saturday,Apple,5,102866.0,Rohit Kumar,36,Jodhpur,Debit Card,3,iPhone 12,2024-12-14,514330.0
+974,12,12,2024,Thursday,Vivo,1,26152.0,Simran Kaur,27,Lucknow,UPI,1,Vivo S1,2024-12-12,26152.0
+975,18,4,2024,Thursday,Vivo,9,21152.0,Amit Yadav,23,Gorakhpur,Cash,3,Vivo S1,2024-04-18,190368.0
+976,13,6,2024,Thursday,Vivo,5,10662.0,Arjun Roy,38,Delhi,UPI,2,Vivo S1,2024-06-13,53310.0
+977,10,3,2024,Sunday,Samsung,9,22439.0,Nisha Rao,20,Lucknow,UPI,3,Galaxy Note 20,2024-03-10,201951.0
+978,22,2,2025,Saturday,OnePlus,2,29002.0,Rohit Kumar,60,Jodhpur,Credit Card,5,OnePlus Nord,2025-02-22,58004.0
+979,13,9,2024,Friday,Vivo,2,21322.0,Manoj Siddiqui,38,Lucknow,Credit Card,5,Vivo Y51,2024-09-13,42644.0
+980,17,2,2025,Monday,Vivo,6,40157.0,Pooja Mishra,60,Chennai,Debit Card,3,Vivo T1,2025-02-17,240942.0
+981,7,3,2025,Friday,Samsung,6,48876.0,Anjali Gupta,55,Bengaluru,UPI,4,Galaxy S21,2025-03-07,293256.0
+982,28,5,2025,Wednesday,Apple,8,63787.0,Riya Das,60,Chennai,UPI,1,iPhone 15,2025-05-28,510296.0
+983,3,2,2025,Monday,Vivo,9,12489.0,Meera Nair,41,Pune,UPI,3,Vivo T1,2025-02-03,112401.0
+984,18,4,2025,Friday,Samsung,8,36696.0,Aarav Sharma,36,Pune,UPI,4,Galaxy A51,2025-04-18,293568.0
+985,5,3,2025,Wednesday,Vivo,2,35919.0,Meera Nair,48,Gorakhpur,Debit Card,4,Vivo Y51,2025-03-05,71838.0
+986,21,4,2025,Monday,Apple,3,75667.0,Kavita Jain,21,Bengaluru,Debit Card,5,iPhone 15,2025-04-21,227001.0
+987,26,3,2025,Wednesday,OnePlus,9,62033.0,Karan Rawat,54,Kolkata,Debit Card,3,OnePlus 11,2025-03-26,558297.0
+988,19,8,2024,Monday,Vivo,5,35490.0,Manoj Siddiqui,31,Delhi,UPI,5,Vivo T1,2024-08-19,177450.0
+989,29,6,2024,Saturday,OnePlus,8,24316.0,Neha Mehta,18,Mumbai,Credit Card,5,OnePlus 10,2024-06-29,194528.0
+990,29,7,2025,Tuesday,Vivo,6,29086.0,Rahul Verma,28,Jodhpur,Cash,3,Vivo T1,2025-07-29,174516.0
+991,7,9,2024,Saturday,Apple,1,121728.0,Riya Das,28,Mumbai,UPI,1,iPhone 15,2024-09-07,121728.0
+992,5,2,2025,Wednesday,Xiaomi,5,26900.0,Aditya Joshi,18,Vadodara,Cash,2,Redmi Note 10,2025-02-05,134500.0
+993,23,5,2024,Thursday,Vivo,8,10681.0,Rohit Kumar,46,Bengaluru,UPI,4,Vivo Y51,2024-05-23,85448.0
+994,11,11,2024,Monday,Xiaomi,6,51396.0,Arjun Roy,22,Hyderabad,UPI,3,Xiaomi 12,2024-11-11,308376.0
+995,22,1,2025,Wednesday,Samsung,2,76508.0,Arjun Roy,54,Mumbai,Debit Card,5,Galaxy Note 20,2025-01-22,153016.0
+996,2,4,2025,Wednesday,Vivo,2,26231.0,Nisha Rao,37,Hyderabad,UPI,5,Vivo V23,2025-04-02,52462.0
+997,19,1,2025,Sunday,Xiaomi,8,33956.0,Amit Yadav,48,Gorakhpur,Debit Card,1,Xiaomi 12,2025-01-19,271648.0
+998,20,9,2024,Friday,Vivo,9,15987.0,Neha Mehta,32,Pune,UPI,5,Vivo V23,2024-09-20,143883.0
+999,4,12,2025,Thursday,Samsung,7,71820.0,Vikas Patel,23,Delhi,UPI,2,Galaxy S22,2025-12-04,502740.0
+1000,9,1,2025,Thursday,Xiaomi,1,31434.0,Kavita Jain,25,Lucknow,UPI,5,Redmi Note 11,2025-01-09,31434.0
